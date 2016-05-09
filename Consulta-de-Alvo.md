@@ -6,7 +6,14 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 
 - GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/nome?chave=123&nomeAlvo=Acacia%20farnesiana
 
-- http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/cultura/produto?chave=123&idCultura=12&idProduto=1
+- GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/cultura/produto?chave=123&idCultura=12&idProduto=1
+
+## Parâmetros
+
+- `chave`: [[A chave é fornecida pelos administradores da API do Receituário]]
+- `nomeAlvo`: [[Valor passado para retornar dados de um especifico alvo]]
+- `idCultura`: [[Valor passado para retornar dados de um determinado alvo por cultura]]
+- `idProduto`: [[Valor passado para retornar dados de um determinado alvo por produto]]
 
 
 
