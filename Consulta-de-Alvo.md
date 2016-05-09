@@ -22,4 +22,8 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 - `nomeCientifico` (String) Nome cientifico da praga
 - `codSiagro` (Integer) Código do Siagro
 
+### Exemplos
+
+GET
+
 
