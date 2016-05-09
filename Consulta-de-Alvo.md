@@ -24,6 +24,17 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 
 ### Exemplos
 
-GET
-
+- GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/nome?chave=123&nomeAlvo=Acacia%20farnesiana
+```json
+{
+   "alvo": [
+      {
+         "idAlvo": 1,
+         "nomeComum": "Aromita",
+         "nomeCientifico": "Acacia farnesiana",
+         "codSiagro": 1689
+      }
+   ]
+}
+```
 
