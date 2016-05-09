@@ -10,10 +10,10 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 
 ## Parâmetros
 
-- `chave`: [[A chave é fornecida pelos administradores da API do Receituário]]
-- `nomeAlvo`: [[Valor passado para retornar dados de um especifico alvo]]
-- `idCultura`: [[Valor passado para retornar dados de um determinado alvo por cultura]]
-- `idProduto`: [[Valor passado para retornar dados de um determinado alvo por produto]]
+- `chave`: A chave é fornecida pelos administradores da API do Receituário
+- `nomeAlvo`: Valor passado para retornar dados de um especifico alvo
+- `idCultura`: Valor passado para retornar dados de um determinado alvo por cultura
+- `idProduto`: Valor passado para retornar dados de um determinado alvo por produto
 
 
 
