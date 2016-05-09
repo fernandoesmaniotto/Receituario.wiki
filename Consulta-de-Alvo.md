@@ -15,6 +15,11 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 - `idCultura`: Valor passado para retornar dados de um determinado alvo por cultura
 - `idProduto`: Valor passado para retornar dados de um determinado alvo por produto
 
+### Retorno
 
+- `idAlvo` (Integer): Identificador único
+- `nomeComum` (String): Nome comum da praga, ex: Abacate
+- `nomeCientifico` (String) Nome cientifico da praga
+- `codSiagro` (Integer) Código do Siagro
 
 
