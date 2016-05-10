@@ -1,0 +1,49 @@
+A API do Receituário Agronômico oferece um serviço para cadastro de Produtor Rural na base de dados do Receituário.
+
+<!--
+## POST Produtor Rural
+-->
+
+### URLs
+
+- POST http://158.69.42.127/Integracao/receituario/api/v1/produtor/inserir
+
+### Parâmetros
+
+Envie um JSON no corpo da requisição, contendo:
+
+- `idMunicipio` (Integer) (__obrigatório__): ID do município.
+- `idEstado` (Integer) (__obrigatório__): ID do município.
+- `nome` (String) (__obrigatório__): Nome do produtor rural.
+- `cpfCnpj` (String) (__obrigatório__): CPF ou CNPJ do produtor.
+- `telefone` (String) (__obrigatório__): Telefone do produtor rural.
+- `endereco` (String): Endereço do produtor rural.
+- `localAplicacao` (String): ID do município.
+- `unidRecebimento` (String): ID do município.
+- `dataCadastro` (Date): Data de cadastro - padrão yyyy-MM-dd;
+- `dataAtualizacao` (Date): Data de atualização - padrão yyyy-MM-dd;
+
+### Exemplo
+
+- POST http://158.69.42.127/Integracao/receituario/api/v1/produtor/inserir
+
+Content-Type: application/json
+
+```json
+{
+   "municipio":{
+      "idMunicipio":1
+   },
+   "estado":{
+      "idEstado":1
+   },
+   "nome":"Fernando teste produtor",
+   "cpfCnpj":"000000",
+   "telefone":"000000",
+   "endereco":"Rua teste",
+   "localAplicacao":"fazenda teste",
+   "unidRecebimento":"un",
+   "dataCadastro":"2016-05-10",
+   "dataAtualizacao":"2016-05-10"
+}
+```
