@@ -24,6 +24,44 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 
 ### Exemplos
 
+- GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/todos?chave=123
+```json
+{
+   "alvo":[
+      {
+         "idAlvo":1,
+         "nomeComum":"Aromita",
+         "nomeCientifico":"Acacia farnesiana",
+         "codSiagro":1689
+      },
+      {
+         "idAlvo":2,
+         "nomeComum":"Serra-goela",
+         "nomeCientifico":"Acacia paniculata",
+         "codSiagro":1124
+      },
+      {
+         "idAlvo":3,
+         "nomeComum":"Arranha-gato ",
+         "nomeCientifico":"Acacia plumosa",
+         "codSiagro":1389
+      },
+      {
+         "idAlvo":4,
+         "nomeComum":"Besouro-das-mudas",
+         "nomeCientifico":"Acalymma sp.",
+         "codSiagro":0
+      },
+      {
+         "idAlvo":5,
+         "nomeComum":"Gorgulho-do-feijão, caruncho",
+         "nomeCientifico":"Acanthoscelides obtectus",
+         "codSiagro":972
+      }
+   ]
+}
+```
+
 - GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/nome?chave=123&nomeAlvo=Acacia%20farnesiana
 ```json
 {
@@ -37,4 +75,22 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
    ]
 }
 ```
-
+- GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/cultura/produto?chave=123&idCultura=12&idProduto=1
+```json
+{
+   "alvo":[
+      {
+         "idAlvo":64,
+         "nomeCientifico":"Alternaria alternata"
+      },
+      {
+         "idAlvo":327,
+         "nomeCientifico":"Colletotrichum gossypii var. cephalosporioides"
+      },
+      {
+         "idAlvo":1058,
+         "nomeCientifico":"Ramularia areola"
+      }
+   ]
+}
+```
