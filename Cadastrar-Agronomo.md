@@ -1,4 +1,4 @@
-A API do Receituário Agronômico oferece um serviço para cadastro de agrônomo na base de dado do Receituário.
+A API do Receituário Agronômico oferece um serviço para cadastro de agrônomo na base de dados do Receituário.
 
 <!--
 ## POST Agrônomo
