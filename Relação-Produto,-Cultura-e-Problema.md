@@ -1,0 +1,1 @@
+A APi do Receituário oferece uma forma para o usuário buscar informações para montar a receita agronômica relacionando o produto, cultura e problema.
