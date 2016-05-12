@@ -2,7 +2,7 @@
 - [[Iniciando]]
 - [[Como Funciona]]
  - [[Segurança]]
-- [[Entidades do Meus Pedidos]]
+- [[Entidade API Receituário]]
  - Clientes: [[GET|GET Clientes]] - [[POST|POST Clientes]] - [[PUT|PUT Clientes]]
  - Produtos: [[GET|GET Produtos]] - [[POST|POST Produtos]] - [[PUT|PUT Produtos]]
  - Tabelas de Preço: [[GET|GET Tabelas de Preço]] - [[POST|POST Tabelas de Preço]] - [[PUT|PUT Tabelas de Preço]]
