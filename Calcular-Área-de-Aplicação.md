@@ -13,7 +13,7 @@ A API do Receituário Agronômico oferece uma forma para o usuário obter o calc
 
 ### Retorno
 
-- `valor` (Integer): Valor decimal do calculo.
+- `valor` (Decimal): Valor decimal do calculo.
 
 ## Exemplos
 
