@@ -2,7 +2,7 @@
 - [[Como Funciona]]
  - [[Segurança]]
 - [[Entidade API Receituário]]
- - Produto: [Consulta de Produto]
+ - Produto: [[Consulta de Produto]]
  - Cultura: [[GET|GET Produtos]] - [[POST|POST Produtos]] - [[PUT|PUT Produtos]]
  - Alvo: [[GET|GET Tabelas de Preço]] - [[POST|POST Tabelas de Preço]] - [[PUT|PUT Tabelas de Preço]]
  - Tabelas de Preço por Cliente: [[POST|POST-Tabelas-de-Preço-por-Cliente]]
