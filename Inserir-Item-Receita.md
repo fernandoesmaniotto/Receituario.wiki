@@ -1,12 +1,12 @@
 A API do Receituário Agronômico oferece um serviço para inserir item na Receita Agronômica na base de dados do Receituário.
 
 <!--
-## POST Agrônomo
+## POST Inserir Item Receita
 -->
 
 ### URLs
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/agronomo/inserir
+- POST http://158.69.42.127/Integracao/receituario/api/v1/receita/inserir/item?chave=123
 
 ### Parâmetros
 
