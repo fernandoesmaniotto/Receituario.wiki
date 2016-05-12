@@ -34,8 +34,8 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
         "idReceita": 4,
         "dataEmissao": "2016-05-15",
         "nomeProdutor": "Fernando",
-        "enderecoPropriedade": "Teste",
-        "nomeAgronomo": "Fernado vfvfv"
+        "enderecoPropriedade": "Propriedade rural teste.",
+        "nomeAgronomo": "Fernado"
       },
       "itemReceita": [
         {
@@ -46,8 +46,8 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
           "nomeComumAlvo": "Mancha-de-Alternaria",
           "areaAplicacao": 1,
           "dose": 1,
-          "diagnostico": "T",
-          "descEpocaAplicacaoCultura": "T",
+          "diagnostico": "",
+          "descEpocaAplicacaoCultura": "",
           "numeroAplicacoes": 1
         }
       ]
