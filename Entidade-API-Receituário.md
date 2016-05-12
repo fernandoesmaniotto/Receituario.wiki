@@ -1,4 +1,4 @@
-Estão disponíveis na API as seguinte entidade: ProdutorRural, Agronomo, Receita, ItemReceita, Produto, Cultura e Alvo.
+Estão disponíveis na API as seguinte entidades: ProdutorRural, Agronomo, Receita, ItemReceita, Produto, Cultura e Alvo.
 
 As entidades são formadas por diversas propriedades, e cada propriedade possui um tipo específico. A API realiza a validação dos dados com base nestes tipos de dados, e recusa operações que não estejam de acordo.
 
