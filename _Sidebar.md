@@ -1,7 +1,7 @@
 - [[Receituário agronômico]]
 - [[Iniciando]]
 - [[Como Funciona]]
- - [[Realizando a integraçao|Como-Funciona#buscando-registros]] 
+ - [[Realizando a integraçao|Como-Funciona]] 
 - [[Sincronizando Dados na Prática]]
  - [[Buscando Informações: Exemplo Prático|Sincronizando-Dados-na-Prática#buscando-informa%C3%A7%C3%B5es-exemplo-pr%C3%A1tico]]
  - [[Enviando Informações: Exemplo Prático|Sincronizando-Dados-na-Prática#enviando-informa%C3%A7%C3%B5es-exemplo-pr%C3%A1tico]]
