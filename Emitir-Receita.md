@@ -53,8 +53,8 @@ Content-Type: application/json
         "idReceita": 4,
         "dataEmissao": "2016-05-15",
         "nomeProdutor": "Fernando",
-        "enderecoPropriedade": "Teste",
-        "nomeAgronomo": "Fernado vfvfv"
+        "enderecoPropriedade": "Propriedade rural teste.",
+        "nomeAgronomo": "Fernado"
       },
       "itemReceita": [
         {
@@ -65,8 +65,8 @@ Content-Type: application/json
           "nomeComumAlvo": "Mancha-de-Alternaria",
           "areaAplicacao": 1,
           "dose": 1,
-          "diagnostico": "T",
-          "descEpocaAplicacaoCultura": "T",
+          "diagnostico": "",
+          "descEpocaAplicacaoCultura": "",
           "numeroAplicacoes": 1
         }
       ]
