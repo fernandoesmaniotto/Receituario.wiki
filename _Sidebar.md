@@ -5,7 +5,7 @@
 - [[Sincronizando Dados na Prática]]
  - [[Buscando Informações: Exemplo Prático|Sincronizando-Dados-na-Prática#buscando-informa%C3%A7%C3%B5es-exemplo-pr%C3%A1tico]]
  - [[Enviando Informações: Exemplo Prático|Sincronizando-Dados-na-Prática#enviando-informa%C3%A7%C3%B5es-exemplo-pr%C3%A1tico]]
-- [[Autenticação e Segurança]]
+- [[Segurança]]
 - [[Entidades do Meus Pedidos]]
  - Clientes: [[GET|GET Clientes]] - [[POST|POST Clientes]] - [[PUT|PUT Clientes]]
  - Produtos: [[GET|GET Produtos]] - [[POST|POST Produtos]] - [[PUT|PUT Produtos]]
