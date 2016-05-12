@@ -11,10 +11,20 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 
 ### Retorno
 
-- `idReceita` (Integer): Identificador único
-- `dataEmissao` (String): Nome comum da cultura, ex: Abacate
-- `nomeProdutor` (String) Nome cientifico da cultura
-- `enderecoPropriedade` (Integer) Código do Siagro
+- `idReceita` (Integer): ID da Receita.
+- `dataEmissao` (Date): Data de emissão da Receita.
+- `nomeProdutor` (String) Nome do produtor.
+- `enderecoPropriedade` (String) Endereço da propriedade.
+- `nomeAgronomo` (String) Nome do agrônomo.
+- `nomeProduto` (String) Nome do produto.
+- `nomeCientificoCultura` (String) Nome científico da cultura. 
+- `nomeCientificoAlvo` (String) Nome Cientifico do alvo. 
+- `nomeComumAlvo` (String) Nome comum do alvo.
+- `areaAplicacao` (Integer)
+- `dose` (Integer)
+- `diagnostico` (String)
+- `descEpocaAplicacaoCultura` (String) Descrição da época de aplicação.
+- `numeroAplicacoes` (Integer) Número de aplicações.
 ```json
 
 {
