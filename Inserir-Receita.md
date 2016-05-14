@@ -10,7 +10,15 @@ A API do Receituário Agronômico oferece um serviço para cadastrar a Receita A
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
-
+- `idProdutorRural` (Integer) (__obrigatório__): ID do produtor rural cadastrado.
+- `idAgronomo` (Integer) (__obrigatório__): ID do agrônomo cadastrado.
+- `idEmpresaSistema` (Intenger) (__obrigatório__): ID da empresa cadastrada.
+- `latitude` (Decimal): Valor da latitude da fazenda.
+- `longitude` (Decimal): Valor da longitude da fazenda.
+- `dataEmissao` (Date): Data da emissão da receita.
+- `tipoRegistro` (String): 
+- `dataCadastro` (Date): Data do cadastro da Receita.
+- `dataAtualizacao` (Date): Data de atualização da Receita.
 
 ### Exemplo Envio
 
@@ -26,7 +34,6 @@ Envie um JSON no corpo da requisição, contendo:
    "latitude":100,
    "longitude":100,
    "dataEmissao":"",
-   "idItensReceita":10,
    "tipoRegistro":"S",
    "dataCadastro":"2016-05-14",
    "dataAtualizacao":""
