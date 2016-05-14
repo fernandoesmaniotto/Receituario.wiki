@@ -49,6 +49,11 @@ Content-Type: application/json
 ```
 
 ### Retorno
+
+- `idProdutorRural` (Integer): ID do Produtor Rural.
+- `dataCadastro` (Date): Data do cadastro.
+- `mensagem` (String): Mensagem de alerta.
+
 ```json
 {
   "sucesso": {
