@@ -77,3 +77,14 @@ Content-Type: application/json
    "senha":"123456"
 }
 ```
+
+### Retorno
+```json
+{
+  "sucesso": {
+    "idAgronomo": 18,
+    "dataCadastro": "2016-05-08",
+    "mensagem": "Agronômo cadastrado com sucesso!"
+  }
+}
+```
