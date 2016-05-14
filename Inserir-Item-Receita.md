@@ -34,8 +34,7 @@ Envie um JSON no corpo da requisição, contendo:
 - `dataCadastro` (Integer) (__obrigatório__): ID do município.
 - `dataAtualizacao` (Integer) (__obrigatório__): ID do município.
 
-### Exemplo Envio
-
+### Exemplo
 
 - POST http://158.69.42.127/Integracao/receituario/api/v1/receita/inserir
 Content-Type: application/json
@@ -76,7 +75,12 @@ Content-Type: application/json
 }
 ```
 
-### Exemplo Retorno
+### Retorno
+
+- `idItemReceita` (Integer): ID do Item da Receita.
+- `dataCadastro` (Date): Data do cadastro.
+- `mensagem` (String): Mensagem de alerta.
+
 ```json
 {
   "sucesso": {
