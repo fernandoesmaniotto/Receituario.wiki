@@ -13,11 +13,19 @@ A API do Receituário Agronômico oferece uma forma para o usuário obter o calc
 
 ### Retorno
 
-- `valor` (Decimal): Valor decimal do calculo.
+- `area` (Decimal): Valor decimal do cálculo.
+- `dataConsulta` (Date): Data da realização da consulta.
+- `mensagem` (String): Mensagem de alerta.
 
 ## Exemplos
 
 - GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/todos?chave=123
 ```json
-1000
+{
+  "sucesso": {
+    "area": "200000",
+    "dataConsulta": "2016-05-14",
+    "mensagem": "Cálculo da área realizado com sucesso!"
+  }
+}
 ```
