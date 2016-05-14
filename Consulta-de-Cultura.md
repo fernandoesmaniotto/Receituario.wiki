@@ -81,5 +81,24 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
 ```
 - GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/produto?chave=123&idProduto=1
 ```json
-{"cultura":[{"idCultura":12,"nomeComum":"Algodão"},{"idCultura":71,"nomeComum":"Feijão"},{"idCultura":132,"nomeComum":"Soja"},{"idCultura":137,"nomeComum":"Trigo"}]}
+{
+   "cultura":[
+      {
+         "idCultura":12,
+         "nomeComum":"Algodão"
+      },
+      {
+         "idCultura":71,
+         "nomeComum":"Feijão"
+      },
+      {
+         "idCultura":132,
+         "nomeComum":"Soja"
+      },
+      {
+         "idCultura":137,
+         "nomeComum":"Trigo"
+      }
+   ]
+}
 ```
