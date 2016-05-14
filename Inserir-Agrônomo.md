@@ -79,6 +79,11 @@ Content-Type: application/json
 ```
 
 ### Retorno
+
+- `idAgronomo` (Integer): ID do agrônomo.
+- `dataCadastro` (Date): Data do cadastro.
+- `mensagem` (String): Mensagem de alerta.
+
 ```json
 {
   "sucesso": {
