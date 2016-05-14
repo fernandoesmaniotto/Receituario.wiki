@@ -36,6 +36,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
+```json
 {
    "produto":{
       "idProduto":1
@@ -69,3 +70,4 @@ Envie um JSON no corpo da requisição, contendo:
    "dataCadastro":"2016-05-10",
    "dataAtualizacao":""
 }
+```
