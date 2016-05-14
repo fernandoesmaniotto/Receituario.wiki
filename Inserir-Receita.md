@@ -20,7 +20,7 @@ Envie um JSON no corpo da requisição, contendo:
 - `dataCadastro` (Date): Data do cadastro da Receita.
 - `dataAtualizacao` (Date): Data de atualização da Receita.
 
-### Exemplo Envio
+### Exemplo
 
 - POST http://158.69.42.127/Integracao/receituario/api/v1/receita/inserir
 ```json
@@ -40,11 +40,11 @@ Envie um JSON no corpo da requisição, contendo:
 }
 ```
 
-### Exemplo Retorno
+### Retorno
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/receita/inserir
-
-Content-Type: application/json
+- `idReceita` (Integer): ID da Receita.
+- `dataCadastro` (Date): Data do cadastro.
+- `mensagem` (String): Mensagem de alerta.
 
 ```json
 {
