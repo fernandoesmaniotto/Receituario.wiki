@@ -12,4 +12,7 @@
  - Cadastro de Produtor Rural: [[Inserir Produtor Rural]]
  - Abrir Receita: [[Inserir Receita]]
  - Inserir item na receita: [[Inserir Item Receita]]
+ - Excluir Item da Receita: [[Excluir Item Receita]]
  - Emitir Receita: [[Emitir Receita]]
+ - Excluir Receita: [[Excluir Receita]]
+ 
