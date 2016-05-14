@@ -6,7 +6,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
 
 - GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/nome?chave=123&nomeCultura=Abacate
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/cultura/produto?chave=123&idCultura=12&idProduto=1
+- GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/produto?chave=123&idProduto=1
 
 ## Parâmetros
 
@@ -79,22 +79,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
    ]
 }
 ```
-- GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/cultura/produto?chave=123&idCultura=12&idProduto=1
+- GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/produto?chave=123&idProduto=1
 ```json
-{
-   "alvo":[
-      {
-         "idAlvo":64,
-         "nomeCientifico":"Alternaria alternata"
-      },
-      {
-         "idAlvo":327,
-         "nomeCientifico":"Colletotrichum gossypii var. cephalosporioides"
-      },
-      {
-         "idAlvo":1058,
-         "nomeCientifico":"Ramularia areola"
-      }
-   ]
-}
+{"cultura":[{"idCultura":12,"nomeComum":"Algodão"},{"idCultura":71,"nomeComum":"Feijão"},{"idCultura":132,"nomeComum":"Soja"},{"idCultura":137,"nomeComum":"Trigo"}]}
 ```
