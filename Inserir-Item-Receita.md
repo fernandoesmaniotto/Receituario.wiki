@@ -33,3 +33,39 @@ Envie um JSON no corpo da requisição, contendo:
 - `diagnostico` (Integer) (__obrigatório__): ID do município.
 - `dataCadastro` (Integer) (__obrigatório__): ID do município.
 - `dataAtualizacao` (Integer) (__obrigatório__): ID do município.
+
+### Exemplo
+
+{
+   "produto":{
+      "idProduto":1
+   },
+   "cultura":{
+      "idCultura":12
+   },
+   "praga":{
+      "idPragas":327
+   },
+   "receita":{
+      "idReceita":4
+   },
+   "idUnidadeAdquirir":1,
+   "dose":1100,
+   "nAplicacoes":2,
+   "qtdeAdquirir":1,
+   "volumeCalda":200,
+   "areaAplicacao":200,
+   "intervaloSeguranca":1000,
+   "descClassToxicologica":"T",
+   "descIngredienteAtivo":"T",
+   "descEpocaAplicCultura":"T",
+   "descEpocaAplicPraga":"T",
+   "descPrecaucaoUso":"T",
+   "descEquipamentoAplicacao":"T",
+   "descRecomendacoes":"T",
+   "descIncompatibilidades":"T",
+   "obs":"teste",
+   "diagnostico":"T",
+   "dataCadastro":"2016-05-10",
+   "dataAtualizacao":""
+}
