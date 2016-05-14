@@ -15,7 +15,7 @@ Envie um JSON no corpo da requisição, contendo:
 - `idReceita` (Integer) (__obrigatório__): ID da Receita a ser excluída.
 
 
-### Exemplo envio
+### Exemplo
 
 - POST http://158.69.42.127/Integracao/receituario/api/v1/receita/excluir?chave=123
 
@@ -27,7 +27,10 @@ Content-Type: application/json
 }
 ```
 
-### Exemplo retorno
+### Retorno
+
+- `mensagem` (String): Mensagem de alerta.
+
 ```json
 {
   "sucesso": {
