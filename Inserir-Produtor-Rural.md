@@ -47,3 +47,14 @@ Content-Type: application/json
    "dataAtualizacao":"2016-05-10"
 }
 ```
+
+### Retorno
+```json
+{
+  "sucesso": {
+    "idProdutorRural": 4,
+    "dataCadastro": "2016-05-09",
+    "mensagem": "Produtora rural cadastrado com sucesso!"
+  }
+}
+```
