@@ -12,27 +12,29 @@ A API do Receituário Agronômico oferece um serviço para inserir item na Recei
 
 Envie um JSON no corpo da requisição, contendo:
 
-- `idProduto` (Integer) (__obrigatório__): ID do município.
-- `idReceita` (Integer) (__obrigatório__): ID do município.
-- `idUnidadeAdquirir` (Integer) (__obrigatório__): ID do município.
-- `dose` (Integer) (__obrigatório__): ID do município.
-- `nAplicacoes` (Integer) (__obrigatório__): ID do município.
-- `qtdeAdquirir` (Integer) (__obrigatório__): ID do município.
-- `volumeCalda` (Integer) (__obrigatório__): ID do município.
-- `areaAplicacao` (Integer) (__obrigatório__): ID do município.
-- `intervaloSeguranca` (Integer) (__obrigatório__): ID do município.
-- `descClassToxicologica` (Integer) (__obrigatório__): ID do município.
-- `descIngredienteAtivo` (Integer) (__obrigatório__): ID do município.
-- `descEpocaAplicCultura` (Integer) (__obrigatório__): ID do município.
-- `descEpocaAplicPraga` (Integer) (__obrigatório__): ID do município.
-- `descPrecaucaoUso` (Integer) (__obrigatório__): ID do município.
-- `descEquipamentoAplicacao` (Integer) (__obrigatório__): ID do município.
-- `descRecomendacoes` (Integer) (__obrigatório__): ID do município.
-- `descIncompatibilidades` (Integer) (__obrigatório__): ID do município.
-- `obs` (Integer) (__obrigatório__): ID do município.
-- `diagnostico` (Integer) (__obrigatório__): ID do município.
-- `dataCadastro` (Integer) (__obrigatório__): ID do município.
-- `dataAtualizacao` (Integer) (__obrigatório__): ID do município.
+- `idProduto` (Integer): ID do município.
+- `idProduto (Integer): ID do produto.
+- `idReceita (Integer): ID da receita.
+- `idUnidadeAdquirir (Integer): ID forma de comercialização produto.
+- `dose (Integer): Dose do produto.
+- `nAplicacoes (Integer): número de aplicações do produto.
+- `qtdeAdquirir (Integer): quantidade a adquirir (essa informação já vem do Faturamento/venda do produto).
+- `volumeCalda (Integer): volume de calda em L/ha do produto.
+- `areaAplicacao (Integer):área calculada em função da dose e nº aplic.
+- `intervaloSeguranca (Integer): Intervalo entre uma aplicação e outra.
+- `descClassToxicologica (String): classe toxicológica do produto.
+- `descIngredienteAtivo (String): Ingrediente ativo do produto.
+- `descEpocaAplicCultura (String): época de aplicação em função da cultura.
+- `descEpocaAplicPraga (String): época de aplicação em função da praga.
+- `descPrecaucaoUso (String): precauções de uso do produto.
+- `descEquipamentoAplicacao (String): descrição do equip. aplic.
+- `descRecomendacoes (String): recomendações de uso do prod.
+- `descIncompatibilidades (String): incompatibilidade entre prod.
+- `obs` (String): campo para observações.
+- `diagnostico` (Integer) (obrigatório): diagnóstico.
+- `dataCadastro` (Date): data do cadastro.
+- `dataAtualizacao` (Date): data de atualização do cadastro.
+
 
 ### Exemplo
 
