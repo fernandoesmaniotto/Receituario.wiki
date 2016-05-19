@@ -21,19 +21,20 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
 - `nomeCientificoCultura` (String) Nome científico da cultura
 - `epocaCultura` (String) Época de aplicação da cultura
 - `idAlvo` (Integer) ID do alvo
-- `doseMin` (Integer) 
-- `doseMax` (Integer) 
-- `numeroAplicacoesMin` (Integer) 
-- `numeroAplicacoesMax` (Integer) 
-- `unidadeAplicacao` (String)
-- `unidadeCultura` (String)
-- `volumeCalda` (Integer)
-- `descAntidotoTratamento` (String)
-- `descEpi` (String)
-- `descIncompatibilidade` (String)
-- `descModoAplicacao` (String)
-- `descPrecaucaoUso` (String)
-- `descPrimeiroSocorro` (String)
+- `doseMin` (Integer): dose mínima de aplicação .
+- `doseMax` (Integer): dose máxima de aplicação.
+- `numeroAplicacoesMin` (Integer): número mínimo de aplicações do prod.
+- `numeroAplicacoesMax` (Integer): número máximo de aplicações do prod. 
+- `unidadeAplicacao` (String): unidade de aplicação. Ex.: ml/ha, ml/100L, L/ha.
+- `unidadeCultura` (String): quando a aplicação do produto é por unidade.
+- `volumeCalda` (Integer): volume da mistura produto mais água a ser aplicado.
+- `descAntidotoTratamento` (String): descrição do antídoto e tratamento.
+- `descEpi` (String): descrição do Equipamento de Proteção Individual.
+- `descIncompatibilidade` (String): Descrição da incompatibilidade dos produtos.
+- `descModoAplicacao` (String): descrição do modo de aplicação do produto.
+- `descPrecaucaoUso` (String): precauções de uso do produto.
+- `descPrimeiroSocorro` (String): descrição dos primeiros socorros.
+
 
 ### Exemplos
 
