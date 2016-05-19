@@ -39,13 +39,13 @@ Content-Type: application/json
 - `nomeCientificoCultura` (String) Nome científico da cultura. 
 - `nomeCientificoAlvo` (String) Nome Cientifico do alvo. 
 - `nomeComumAlvo` (String) Nome comum do alvo.
-- `areaAplicacao` (Integer)
-- `dose` (Integer)
-- `diagnostico` (String)
+- `areaAplicacao` (Integer) tamanho da área onde será aplicado o produto
+- `dose` (Integer) dose do produto comercial
+- `diagnostico` (String) relação produto/cultura/problema
 - `descEpocaAplicacaoCultura` (String) Descrição da época de aplicação.
 - `numeroAplicacoes` (Integer) Número de aplicações.
-```json
 
+```json
 {
   "receitaEmitida": [
     {
