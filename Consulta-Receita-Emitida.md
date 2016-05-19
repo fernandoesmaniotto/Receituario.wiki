@@ -20,9 +20,9 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 - `nomeCientificoCultura` (String) Nome científico da cultura. 
 - `nomeCientificoAlvo` (String) Nome Cientifico do alvo. 
 - `nomeComumAlvo` (String) Nome comum do alvo.
-- `areaAplicacao` (Integer)
-- `dose` (Integer)
-- `diagnostico` (String)
+- `areaAplicacao` (Integer): área calculada em função da dose de aplicação.
+- `dose` (Integer): dose do produto variável em função do alvo.
+- `diagnostico` (String): relação entre cultura e problema.
 - `descEpocaAplicacaoCultura` (String) Descrição da época de aplicação.
 - `numeroAplicacoes` (Integer) Número de aplicações.
 ```json
