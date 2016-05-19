@@ -28,17 +28,13 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
 - `unidadeAplicacao` (String): unidade de aplicação. Ex.: ml/ha, ml/100L, L/ha.
 - `unidadeCultura` (String): quando a aplicação do produto é por unidade.
 - `volumeCalda` (Integer): volume da mistura produto mais água a ser aplicado.
-- `areaAplicacao` (Integer): área calculada em função da dose de aplicação.
-- `dose` (Integer): dose do produto variável em função do alvo.
-- `diagnostico` (String): relação entre cultura e problema.
-- `descEpocaAplicacaoCultura` (String) Descrição da época de aplicação.
-- `numeroAplicacoes` (Integer) Número de aplicações.
 - `descAntidotoTratamento` (String): descrição do antídoto e tratamento.
 - `descEpi` (String): descrição do Equipamento de Proteção Individual.
 - `descIncompatibilidade` (String): Descrição da incompatibilidade dos produtos.
 - `descModoAplicacao` (String): descrição do modo de aplicação do produto.
 - `descPrecaucaoUso` (String): precauções de uso do produto.
 - `descPrimeiroSocorro` (String): descrição dos primeiros socorros.
+
 
 
 ### Exemplos
