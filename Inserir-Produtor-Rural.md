@@ -13,13 +13,13 @@ A API do Receituário Agronômico oferece um serviço para cadastro de Produtor 
 Envie um JSON no corpo da requisição, contendo:
 
 - `idMunicipio` (Integer) (__obrigatório__): ID do município.
-- `idEstado` (Integer) (__obrigatório__): ID do município.
+- `idEstado` (Integer) (__obrigatório__): ID do estado.
 - `nome` (String) (__obrigatório__): Nome do produtor rural.
 - `cpfCnpj` (String) (__obrigatório__): CPF ou CNPJ do produtor.
 - `telefone` (String) (__obrigatório__): Telefone do produtor rural.
 - `endereco` (String): Endereço do produtor rural.
-- `localAplicacao` (String): ID do município.
-- `unidRecebimento` (String): ID do município.
+- `localAplicacao` (String) (__obrigatório__): Local de aplicação do produto (Fazenda).
+- `unidRecebimento` (String): Local para recebimento de embalagens de agrotóxicos.
 - `dataCadastro` (Date): Data de cadastro - padrão yyyy-MM-dd;
 - `dataAtualizacao` (Date): Data de atualização - padrão yyyy-MM-dd;
 
