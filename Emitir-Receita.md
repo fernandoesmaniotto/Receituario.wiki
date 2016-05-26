@@ -36,7 +36,8 @@ Content-Type: application/json
 - `enderecoPropriedade` (String) Endereço da propriedade.
 - `nomeAgronomo` (String) Nome do agrônomo.
 - `nomeProduto` (String) Nome do produto.
-- `nomeCientificoCultura` (String) Nome científico da cultura. 
+- `nomeCientificoCultura` (String) Nome científico da cultura.
+- `nomeComumCultura` (String) Nome comum da cultura. 
 - `nomeCientificoAlvo` (String) Nome Cientifico do alvo. 
 - `nomeComumAlvo` (String) Nome comum do alvo.
 - `areaAplicacao` (Integer) tamanho da área onde será aplicado o produto
