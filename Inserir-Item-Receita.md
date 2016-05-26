@@ -12,29 +12,22 @@ A API do Receituário Agronômico oferece um serviço para inserir item na Recei
 
 Envie um JSON no corpo da requisição, contendo:
 
-- `idProduto` (Integer): ID do município.
-- `idProduto (Integer): ID do produto.
-- `idReceita (Integer): ID da receita.
-- `idUnidadeAdquirir (Integer): ID forma de comercialização produto.
-- `dose (Integer): Dose do produto.
-- `nAplicacoes (Integer): número de aplicações do produto.
-- `qtdeAdquirir (Integer): quantidade a adquirir (essa informação já vem do Faturamento/venda do produto).
-- `volumeCalda (Integer): volume de calda em L/ha do produto.
-- `areaAplicacao (Integer):área calculada em função da dose e nº aplic.
-- `intervaloSeguranca (Integer): Intervalo entre uma aplicação e outra.
-- `descClassToxicologica (String): classe toxicológica do produto.
-- `descIngredienteAtivo (String): Ingrediente ativo do produto.
-- `descEpocaAplicCultura (String): época de aplicação em função da cultura.
-- `descEpocaAplicPraga (String): época de aplicação em função da praga.
-- `descPrecaucaoUso (String): precauções de uso do produto.
-- `descEquipamentoAplicacao (String): descrição do equip. aplic.
-- `descRecomendacoes (String): recomendações de uso do prod.
-- `descIncompatibilidades (String): incompatibilidade entre prod.
+- `idProduto` (Integer) (__obrigatório__): ID do produto.
+- `idCultura` (Integer) (__obrigatório__): ID da cultura.
+- `idPragas` (Integer) (__obrigatório__): ID da praga.
+- `idReceita` (Integer) (__obrigatório__): ID da receita.
+- `idUnidadeAdquirir` (Integer) (__obrigatório__): ID forma de comercialização produto.
+- `dose` (Integer): Dose do produto.
+- `nAplicacoes` (Integer): número de aplicações do produto.
+- `qtdeAdquirir` (Integer): quantidade a adquirir (essa informação já vem do Faturamento/venda do produto).
+- `volumeCalda` (Integer): volume de calda em L/ha do produto.
+- `areaAplicacao` (Integer):área calculada em função da dose e nº aplic.
+- `descEquipamentoAplicacao` (String): descrição do equip. aplic.
+- `descRecomendacoes` (String): recomendações de uso do prod.
+- `descModoAplicacao` (String): modo de aplicação do prod.
 - `obs` (String): campo para observações.
-- `diagnostico` (Integer) (obrigatório): diagnóstico.
 - `dataCadastro` (Date): data do cadastro.
 - `dataAtualizacao` (Date): data de atualização do cadastro.
-
 
 ### Exemplo
 
@@ -55,23 +48,17 @@ Content-Type: application/json
    "receita":{
       "idReceita":4
    },
-   "idUnidadeAdquirir":1,
    "dose":1100,
    "nAplicacoes":2,
+   "idUnidadeAdquirir": 1,
    "qtdeAdquirir":1,
    "volumeCalda":200,
    "areaAplicacao":200,
-   "intervaloSeguranca":1000,
-   "descClassToxicologica":"T",
-   "descIngredienteAtivo":"T",
-   "descEpocaAplicCultura":"T",
-   "descEpocaAplicPraga":"T",
-   "descPrecaucaoUso":"T",
-   "descEquipamentoAplicacao":"T",
-   "descRecomendacoes":"T",
-   "descIncompatibilidades":"T",
-   "obs":"teste",
-   "diagnostico":"T",
+   "intervaloSeguranca":1000, 
+   "descEquipamentoAplicacao":"Equipamento de aplicação",
+   "descRecomendacoes":"Recomendações",  
+   "descModoAplicacao":"Modo de aplicação",  
+   "obs":"teste",  
    "dataCadastro":"2016-05-10",
    "dataAtualizacao":""
 }
