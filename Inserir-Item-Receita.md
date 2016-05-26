@@ -17,15 +17,15 @@ Envie um JSON no corpo da requisição, contendo:
 - `idPragas` (Integer) (__obrigatório__): ID da praga.
 - `idReceita` (Integer) (__obrigatório__): ID da receita.
 - `idUnidadeAdquirir` (Integer) (__obrigatório__): ID forma de comercialização produto.
-- `dose` (Integer): Dose do produto.
-- `nAplicacoes` (Integer): número de aplicações do produto.
-- `qtdeAdquirir` (Integer): quantidade a adquirir (essa informação já vem do Faturamento/venda do produto).
-- `volumeCalda` (Integer): volume de calda em L/ha do produto.
-- `areaAplicacao` (Integer):área calculada em função da dose e nº aplic.
+- `dose` (Integer) (__obrigatório__): Dose do produto.
+- `nAplicacoes` (Integer) (__obrigatório__): número de aplicações do produto.
+- `qtdeAdquirir` (Integer) (__obrigatório__): quantidade a adquirir (essa informação já vem do Faturamento/venda do produto).
+- `volumeCalda` (Integer) (__obrigatório__): volume de calda em L/ha do produto.
+- `areaAplicacao` (Integer) (__obrigatório__):área calculada em função da dose e nº aplic.
 - `descEquipamentoAplicacao` (String): descrição do equip. aplic.
 - `descRecomendacoes` (String): recomendações de uso do prod.
-- `descModoAplicacao` (String): modo de aplicação do prod.
-- `obs` (String): campo para observações.
+- `descModoAplicacao` (String) (__obrigatório__): modo de aplicação do prod.
+- `obs` (String) (__obrigatório__): campo para observações.
 - `dataCadastro` (Date): data do cadastro.
 - `dataAtualizacao` (Date): data de atualização do cadastro.
 
