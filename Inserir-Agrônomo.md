@@ -25,7 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
 - `complemento` (String): Complemento do endereço.
 - `nReceitasArt` (Integer): Quantidade de receitas por ART.
 - `nReceitasMes` (Integer): Quantidade de receitas por mês.
-- `ultimaReceita` (Integer): ID da ultima receita emitida.
+- `ultimaReceita` (Integer) (__obrigatório__): Valor sequencial da receita emitida.
 - `ativo` (boolean): Determina se o cadastro esta ativo ou não.
 - `buscaArt` (String): campo desabilitado
 - `artPrimaria` (String): Número de ART utilizada na emissão das Receitas Agro.
