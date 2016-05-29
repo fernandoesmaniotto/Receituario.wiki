@@ -16,25 +16,23 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
 
 - `idProduto` (Integer): ID do produto da base do receituário.
 - `nomeProduto` (String): Nome do produto.
+- `codSiagroProduto` (Integer): Código do siagro do produto.
+- `classeToxicologica` (String): Classe toxicológica do produto.
 - `idCultura` (Integer) ID da cultura da base do receituário.
-- `nomeComumCultura` (String) Nome comum da cultura
-- `nomeCientificoCultura` (String) Nome científico da cultura
-- `epocaCultura` (String) Época de aplicação da cultura
-- `idAlvo` (Integer) ID do alvo
+- `nomeComumCultura` (String) Nome comum da cultura.
+- `nomeCientificoCultura` (String) Nome científico da cultura.
+- `codSiagroCultura` (Integer) Código do siagro da cultura.
+- `nomeCientificoPraga` (String) Nome científico da praga.
+- `nomeComumPraga` (String) Nome comum da praga.
+- `codSiagroAlvo` (Integer) Código do siagro da praga.
 - `doseMin` (Integer): dose mínima de aplicação .
 - `doseMax` (Integer): dose máxima de aplicação.
+- `volumeCalda` (Integer): Volume da calda.
 - `numeroAplicacoesMin` (Integer): número mínimo de aplicações do prod.
 - `numeroAplicacoesMax` (Integer): número máximo de aplicações do prod. 
-- `unidadeAplicacao` (String): unidade de aplicação. Ex.: ml/ha, ml/100L, L/ha.
-- `unidadeCultura` (String): quando a aplicação do produto é por unidade.
-- `volumeCalda` (Integer): volume da mistura produto mais água a ser aplicado.
-- `descAntidotoTratamento` (String): descrição do antídoto e tratamento.
-- `descEpi` (String): descrição do Equipamento de Proteção Individual.
-- `descIncompatibilidade` (String): Descrição da incompatibilidade dos produtos.
-- `descModoAplicacao` (String): descrição do modo de aplicação do produto.
-- `descPrecaucaoUso` (String): precauções de uso do produto.
-- `descPrimeiroSocorro` (String): descrição dos primeiros socorros.
-
+- `intervaloSeguranca` (Integer): número máximo de aplicações do prod. 
+- `unidadeCultura` (String) Unidade da cultura..
+- `unidadeAplicacao` (String) Unidade de aplicação.
 
 
 ### Exemplos
@@ -45,7 +43,7 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
   {
     "idProduto": 1,
     "nome": "Locker",
-    "codSiagroProduto": 1,
+    "codSiagroProduto": 1763,
     "classeToxicologica": "III - Medianamente Tóxico",
     "idCultura": 12,
     "nomeCientificoCultura": "Gossypium hirsutum L.",
