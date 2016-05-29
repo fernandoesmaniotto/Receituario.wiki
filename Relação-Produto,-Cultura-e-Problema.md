@@ -33,6 +33,16 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
 - `intervaloSeguranca` (Integer): número máximo de aplicações do prod. 
 - `unidadeCultura` (String) Unidade da cultura..
 - `unidadeAplicacao` (String) Unidade de aplicação.
+- `descAntidotoTratamento` (String) Descrição do antídoto de tratamento.
+- `descEpi` (String) Descrição do EPI.
+- `descIncompatibilidade` (String) Descrição de incompatibilidades.
+- `descPrecaucaoUso` (String) Descrição de precaução de uso.
+- `descPrimeiroSocorro` (String) Descrição de primeiros socorros.
+- `epocaCultura` (String) Época da cultura.
+- `epocaPraga` (String) Época da praga.
+- `descModoAplicacao` (String) Descrição do modo de aplicação.
+- `ambientes` (Array String) Lista de meio ambientes.
+- `ingredientes` (Array String) Lista de ingredientes ativos.
 
 
 ### Exemplos
