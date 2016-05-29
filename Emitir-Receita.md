@@ -102,44 +102,6 @@ Content-Type: application/json
       "meioAmbiente": [
         " - Produto MUITO PERIGOSO ao Meio Ambiente (CLASSE II)."
       ]
-    },
-    {
-      "idReceitaItem": 5,
-      "nomeProduto": "Locker",
-      "classeToxicologicaProduto": "descrição classe toxicologica",
-      "descPrimeiroSocorroProduto": "Procure logo um serviço médico de emergência levando a embalagem, rótulo, bula e/ou receituário agronômico do produto.\r\nINGESTÃO: Não induzir o vômito. Em caso de vômito, manter a cabeça abaixo do nível dos quadris ou em posição lateral, se o indivíduo estiver deitado, para evitar aspiração do conteúdo gástrico. Procurar um serviço de saúde levando a embalagem, rótulo, bula ou receituário agronômico do produto. \r\nOLHOS: Retirar lentes de contato se presentes. Lavar os olhos com água corrente em abundância por 15 minutos elevando as pálpebras ocasionalmente. Procure o médico levando a embalagem, rótulo, bula ou receituário agronômico do produto.\r\nPELE: Remover roupas e sapatos contaminados. Lavar as áreas atingidas com água corrente e sabão em abundância. Procure o médico, levando a embalagem, rótulo, bula ou receituário agronômico do produto.\r\nINALAÇÃO: Remover a vítima para local arejado. Procure o médico, levando a embalagem, rótulo, bula ou receituário agronômico do produto.\r\nProcure logo um serviço médico de emergência levando a embalagem, rótulo, bula e/ou receituário agronômico do produto.",
-      "descIncompatibilidadeProduto": "descrição da incompatibilidade",
-      "codSiagroProduto": 1,
-      "nomeComumCultura": "Algodão",
-      "nomeCientificoCultura": "Gossypium hirsutum L.",
-      "codSiagroCultura": 46,
-      "nomeComumAlvo": "Ramulose",
-      "nomeCientificoAlvo": "Colletotrichum gossypii var. cephalosporioides",
-      "codSiagroAlvo": 2472,
-      "intervaloSeguranca": 1000,
-      "volumeCalda": 200,
-      "descRecomendacoes": "descrição das recomendações",
-      "descEquipamentoAplicacao": "descrição do equipamento de aplicação",
-      "descPrecaucaoUso": "descrição da precaução de uso",
-      "dose": 1100,
-      "qtdeAdquirir": 1,
-      "idUnidadeAdquirir": 1,
-      "descEpocaAplicPraga": "descrição da época da praga",
-      "areaAplicacao": 200,
-      "diagnostico": "diagnostico",
-      "descEpocaAplicCultura": "descrição aplicação cultura,
-      "nAplicacoes": 2,
-      "descModoAplicacao": "modo",
-      "descEpi": "descrição EPI",
-      "unidadeDose": "unidade da dose",
-      "ingredienteAtivo": [
-        "Carbendazim",
-        "Tebuconazol",
-        "Cresoxim-metílico"
-      ],
-      "meioAmbiente": [
-        " - Produto MUITO PERIGOSO ao Meio Ambiente (CLASSE II)."
-      ]
     }
   ]
 }
