@@ -130,8 +130,8 @@ Content-Type: application/json
       "descEpocaAplicCultura": "descrição aplicação cultura,
       "nAplicacoes": 2,
       "descModoAplicacao": "modo",
-      "descEpi": "descrição do epi",
-      "unidadeDose": "",
+      "descEpi": "descrição EPI",
+      "unidadeDose": "unidade da dose",
       "ingredienteAtivo": [
         "Carbendazim",
         "Tebuconazol",
