@@ -75,8 +75,8 @@ Content-Type: application/json
    - `descModoAplicacao` (Integer) Descrição do modo de aplicação.
    - `descEpi` (Integer) Descrição do EPI.
    - `unidadeDose` (String) Unidade da dose.
-   - `ingredienteAtivo` (Array String) Lista de descrição de ingredientes ativos.
-   - `meioAmbiente` (Array String) Lista de descrição de meio ambiente.
+   - `ingredienteAtivo` (List) Lista de descrição de ingredientes ativos.
+   - `meioAmbiente` (List) Lista de descrição de meio ambiente.
 
 ```json
 {
