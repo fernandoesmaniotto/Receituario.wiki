@@ -14,17 +14,51 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 - `idReceita` (Integer): ID da Receita.
 - `dataEmissao` (Date): Data de emissão da Receita.
 - `nomeProdutor` (String) Nome do produtor.
-- `enderecoPropriedade` (String) Endereço da propriedade.
+- `cpfCnpjProdutor` (String) cpf/cnpj do produtor.
+- `estado` (String) Estado/Sigla do produtor .
+- `municipio` (String) Município do produtor.
+- `localAplicacao` (String) Local de aplicação da propriedade.
+- `unidRecebimento` (String) Unidade de recebimento.
+- `endereco` (String) Endereço do produtor.
+- `telefone` (String) Telefone do produtor.
 - `nomeAgronomo` (String) Nome do agrônomo.
-- `nomeProduto` (String) Nome do produto.
-- `nomeCientificoCultura` (String) Nome científico da cultura. 
-- `nomeCientificoAlvo` (String) Nome Cientifico do alvo. 
-- `nomeComumAlvo` (String) Nome comum do alvo.
-- `areaAplicacao` (Integer): área calculada em função da dose de aplicação.
-- `dose` (Integer): dose do produto variável em função do alvo.
-- `diagnostico` (String): relação entre cultura e problema.
-- `descEpocaAplicacaoCultura` (String) Descrição da época de aplicação.
-- `numeroAplicacoes` (Integer) Número de aplicações.
+- `ultimaReceita` (Integer) Número da última receita emitida.
+- `nReceita` (Integer) Número de receitas. 
+- `cpf` (String) CPF do agrônomo.
+- `profissao` (String) Profissão do agrônomo.
+- `crea` (String) Número do crea do agrônomo.
+- `itens` (List) Lista dos itens da receita.
+   - `idReceitaItem` (Integer) ID do item da receita.
+   - `nomeProduto` (String) Nome do produto.
+   - `classeToxicologicaProduto` (String) Classe toxicológica.
+   - `descPrimeiroSocorroProduto` (String) Descrição dos primeiros socorros.
+   - `descIncompatibilidadeProduto` (String) Descrição de incompatibilidades.
+   - `codSiagroProduto` (Integer) Código do siagro do produto.
+   - `nomeComumCultura` (String) Nome comum da cultura.
+   - `nomeCientificoCultura` (String) nome científico da cultura.
+   - `codSiagroCultura` (Integer) Código siagro da cultura.
+   - `nomeComumAlvo` (String) Nome comum do alvo.
+   - `nomeCientificoAlvo` (String) Nome científico do alvo.
+   - `codSiagroAlvo` (Integer) Código siagro do alvo.
+   - `intervaloSeguranca` (Integer) Intervalo de segurança.
+   - `volumeCalda` (Integer) ID do item da receita.
+   - `descRecomendacoes` (String) Descrição das recomendações.
+   - `descEquipamentoAplicacao` (String) Descrição do equipamento de aplicação.
+   - `descPrecaucaoUso` (String) Descrição das precauções de uso.
+   - `dose` (Long) Dose.
+   - `qtdeAdquirir` (Integer) Quantidade a adquirir.
+   - `idUnidadeAdquirir` (Integer) Unidade adquirir.
+   - `descEpocaAplicPraga` (String) Descrição da época de aplicação da praga.
+   - `areaAplicacao` (Long) Área de aplicação.
+   - `diagnostico` (String) Descrição do diagnostico.
+   - `descEpocaAplicCultura` (String) Descrição da época aplicação da cultura.
+   - `nAplicacoes` (Integer) Número de aplicações.
+   - `descModoAplicacao` (Integer) Descrição do modo de aplicação.
+   - `descEpi` (Integer) Descrição do EPI.
+   - `unidadeDose` (String) Unidade da dose.
+   - `ingredienteAtivo` (List) Lista de descrição de ingredientes ativos.
+   - `meioAmbiente` (List) Lista de descrição de meio ambiente.
+
 ```json
 {
   "idReceita": 4,
