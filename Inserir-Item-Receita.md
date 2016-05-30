@@ -50,7 +50,7 @@ Content-Type: application/json
    "cultura":{
       "idCultura":12
    },
-   "pragas":{
+   "praga":{
       "idPragas":64
    },
    "produto":{
