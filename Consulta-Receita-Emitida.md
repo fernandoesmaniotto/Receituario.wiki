@@ -27,6 +27,11 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 - `cpf` (String) CPF do agrônomo.
 - `profissao` (String) Profissão do agrônomo.
 - `crea` (String) Número do crea do agrônomo.
+- `nomeEmpresa` (String) Nome da empresa.
+- `cnpjEmpresa` (String) CNPJ da empresa.
+- `cepEmpresa` (String) CEP da empresa.
+- `estadoEmpresa` (String) Estado da empresa.
+- `municipioEmpresa` (String) Município da empresa.
 - `itens` (List) Lista dos itens da receita.
    - `idReceitaItem` (Integer) ID do item da receita.
    - `nomeProduto` (String) Nome do produto.
@@ -56,6 +61,8 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
    - `descModoAplicacao` (Integer) Descrição do modo de aplicação.
    - `descEpi` (Integer) Descrição do EPI.
    - `unidadeDose` (String) Unidade da dose.
+   - `tipoAplicacao` (String) Tipo de aplicação.
+   - `localAplicacao` (String) Local de aplicação.
    - `ingredienteAtivo` (List) Lista de descrição de ingredientes ativos.
    - `meioAmbiente` (List) Lista de descrição de meio ambiente.
 
