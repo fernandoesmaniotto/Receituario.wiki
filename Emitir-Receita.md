@@ -46,6 +46,11 @@ Content-Type: application/json
 - `cpf` (String) CPF do agrônomo.
 - `profissao` (String) Profissão do agrônomo.
 - `crea` (String) Número do crea do agrônomo.
+- `nomeEmpresa` (String) Nome da empresa.
+- `cnpjEmpresa` (String) CNPJ da empresa.
+- `cepEmpresa` (String) CEP da empresa.
+- `estadoEmpresa` (String) Estado da empresa.
+- `municipioEmpresa` (String) Município da empresa.
 - `itens` (List) Lista dos itens da receita.
    - `idReceitaItem` (Integer) ID do item da receita.
    - `nomeProduto` (String) Nome do produto.
@@ -75,66 +80,72 @@ Content-Type: application/json
    - `descModoAplicacao` (Integer) Descrição do modo de aplicação.
    - `descEpi` (Integer) Descrição do EPI.
    - `unidadeDose` (String) Unidade da dose.
+   - `tipoAplicacao` (String) Tipo de aplicação.
+   - `localAplicacao` (String) Local de aplicação.
    - `ingredienteAtivo` (List) Lista de descrição de ingredientes ativos.
    - `meioAmbiente` (List) Lista de descrição de meio ambiente.
 
 ```json
 {
-  "idReceita": 4,
-  "dataEmissao": "2016-05-15",
-  "nomeProdutor": "Fernando",
-  "cpfCnpjProdutor": "000000",
-  "estado": "Paraná-PR",
-  "municipio": "Abatiá",
-  "localAplicacao": "teste",
-  "unidRecebimento": "un",
-  "endereco": "Teste",
-  "telefone": "000000",
-  "nomeAgronomo": "Fernado",
-  "ultimaReceita": 1,
-  "nReceita": 10,
-  "cpf": "0000000000",
-  "profissao": "Agronomo",
-  "crea": "0000",
-  "itens": [
-    {
-      "idReceitaItem": 4,
-      "nomeProduto": "Locker",
-      "classeToxicologicaProduto": "classe toxicologica",
-      "descPrimeiroSocorroProduto": "Procure logo um serviço médico de emergência levando a embalagem, rótulo, bula e/ou receituário agronômico do produto.\r\nINGESTÃO: Não induzir o vômito. Em caso de vômito, manter a cabeça abaixo do nível dos quadris ou em posição lateral, se o indivíduo estiver deitado, para evitar aspiração do conteúdo gástrico. Procurar um serviço de saúde levando a embalagem, rótulo, bula ou receituário agronômico do produto. \r\nOLHOS: Retirar lentes de contato se presentes. Lavar os olhos com água corrente em abundância por 15 minutos elevando as pálpebras ocasionalmente. Procure o médico levando a embalagem, rótulo, bula ou receituário agronômico do produto.\r\nPELE: Remover roupas e sapatos contaminados. Lavar as áreas atingidas com água corrente e sabão em abundância. Procure o médico, levando a embalagem, rótulo, bula ou receituário agronômico do produto.\r\nINALAÇÃO: Remover a vítima para local arejado. Procure o médico, levando a embalagem, rótulo, bula ou receituário agronômico do produto.\r\nProcure logo um serviço médico de emergência levando a embalagem, rótulo, bula e/ou receituário agronômico do produto.",
-      "descIncompatibilidadeProduto": "incompatibilidade do produto",
-      "codSiagroProduto": 1,
-      "nomeComumCultura": "Algodão",
-      "nomeCientificoCultura": "Gossypium hirsutum L.",
-      "codSiagroCultura": 46,
-      "nomeComumAlvo": "Mancha-de-Alternaria",
-      "nomeCientificoAlvo": "Alternaria alternata",
-      "codSiagroAlvo": 986,
-      "intervaloSeguranca": 1,
-      "volumeCalda": 1,
-      "descRecomendacoes": "recomentações",
-      "descEquipamentoAplicacao": "equipamento de aplicação",
-      "descPrecaucaoUso": "precaução de uso",
-      "dose": 1,
-      "qtdeAdquirir": 1,
-      "idUnidadeAdquirir": 1,
-      "descEpocaAplicPraga": "descrição da época da aplicação da praga",
-      "areaAplicacao": 1,
-      "diagnostico": "diagnostico",
-      "descEpocaAplicCultura": "descrição da aplicação cultura",
-      "nAplicacoes": 1,
-      "descModoAplicacao": "modo",
-      "descEpi": "epi",
-      "unidadeDose": "",
-      "ingredienteAtivo": [
-        "Carbendazim",
-        "Tebuconazol",
-        "Cresoxim-metílico"
-      ],
-      "meioAmbiente": [
-        " - Produto MUITO PERIGOSO ao Meio Ambiente (CLASSE II)."
-      ]
-    }
-  ]
+   "idReceita":4,
+   "dataEmissao":"2016-05-15",
+   "nomeProdutor":"AGRICULTOR 4 TESTE",
+   "cpfCnpjProdutor":"12344444444",
+   "estado":"Acre-AC",
+   "municipio":"Alta Floresta D\u0027Oeste",
+   "localAplicacao":"FAZENDA QUATRO",
+   "unidRecebimento":"UNIDADE DE RECEBIMENTO QUATRO BARRAS",
+   "endereco":"BR",
+   "telefone":"444444555454",
+   "nomeAgronomo":"AGRONOMO MARCOS TESTE 4",
+   "ultimaReceitaEmitida":1,
+   "cpf":"44444444444",
+   "profissao":"ENGENHEIRO AGRÔNOMO 4",
+   "crea":"444444/D",
+   "nomeEmpresa":"Fernando",
+   "cnpjEmpresa":"14.226.464/0001-25",
+   "cepEmpresa":"83820-000",
+   "estadoEmpresa":"Paraná-PR",
+   "municipioEmpresa":"Mandirituba",
+   "itens":[
+      {
+         "idReceitaItem":5,
+         "nomeProduto":"Emerald",
+         "classeToxicologicaProduto":"II - Altamente Tóxico",
+         "descPrimeiroSocorroProduto":"Procure logo um serviço médico de emergência levando a embalagem, rótulo, bula e/ou receituário agronômico do produto.\r\nINGESTÃO: Se engolir o produto, não provoque vômito. Caso o vômito ocorra naturalmente, deite a pessoa de lado. Não dê nada para beber ou comer.\r\nOLHOS: Em caso de contato, lave com muita água corrente durante pelo menos 15 minutos. Evite que a água de lavagem entre no outro olho.\r\nPELE: Em caso de contato, tire a roupa contaminada e lave a pele com muita água corrente e sabão neutro.\r\nINALAÇÃO: Se o produto for inalado (“respirado”), leve a pessoa para um local aberto e ventilado.\r\nA pessoa que ajudar deveria proteger-se da contaminação usando luvas e avental impermeáveis, por exemplo.",
+         "descIncompatibilidadeProduto":"",
+         "codSiagroProduto":1461,
+         "nomeComumCultura":"Algodão",
+         "nomeCientificoCultura":"Gossypium hirsutum L.",
+         "codSiagroCultura":46,
+         "nomeComumAlvo":"Ramulária",
+         "nomeCientificoAlvo":"Ramularia areola",
+         "codSiagroAlvo":2086,
+         "intervaloSeguranca":28,
+         "volumeCalda":200,
+         "descRecomendacoes":"Descrição das recomendações",
+         "descEquipamentoAplicacao":"Descrição do equipamento de aplicação",
+         "descPrecaucaoUso":"Não aplique o produto na presença de ventos fortes, nas horas mais quente do dia ou com baixa umidade relativa do ar.",
+         "dose":300,
+         "qtdeAdquirir":1,
+         "idUnidadeAdquirir":1,
+         "descEpocaAplicPraga":"Infecção",
+         "areaAplicacao":100,
+         "descEpocaAplicCultura":"Pós-emergente",
+         "nAplicacoes":3,
+         "descModoAplicacao":"Descrição do modo de aplicação",
+         "descEpi":"Utilize equipamento de proteção individual - EPI: macacão de algodão hidrorrepelente com mangas compridas passando por cima do punho das luvas e as pernas das calças por cima das botas; botas de borracha; mascara com filtro combinado (filtro químico contra vapores orgânicos e filtro mecânico classe P2), óculos de segurança com proteção lateral, touca árabe e luvas de nitrila.",
+         "unidadeDose":"Unidade da dose",
+         "tipoAplicacao":"Pulverização",
+         "localAplicacao":"Na cultura",
+         "ingredienteAtivo":[
+            "Tetraconazol - 12.5%"
+         ],
+         "meioAmbiente":[
+            " - Produto PERIGOSO ao Meio Ambiente (CLASSE III).",
+            " - Este produto é ALTAMENTE PERSISTENTE no meio ambiente."
+         ]
+      }
+   ]
 }
 ```
