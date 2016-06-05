@@ -2,14 +2,15 @@ A API do Receituário Agronômico oferece uma forma para o usuário obter o calc
 
 ### URLs
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/receita/calcular-area-aplicacao?chave=123&valorUnidade=100&valorHectare=100&valorUnidadeHectare=100
+- GET http://158.69.42.127/Integracao/receituario/api/v1/receita/calcular-area-aplicacao?chave=123&idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
 
 ## Parâmetros
 
 - `chave`: A chave é fornecida pelos administradores da API do Receituário
-- `valorUnidade`: 
-- `valorHectare`: 
-- `valorUnidadeHectare`:
+- `idUnidadeDose`: ID da unidade da dose.
+- `qtdeAdquirir`: Quantidade a adquirir.
+- `nAplicacao`: Quantidade de aplicação.
+- `volumeCalda`: Valor do volume de calda.
 
 ### Retorno
 
@@ -19,13 +20,14 @@ A API do Receituário Agronômico oferece uma forma para o usuário obter o calc
 
 ## Exemplos
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/alvo/consultar/todos?chave=123
+- GET http://158.69.42.127/Integracao/receituario/api/v1/receita/calcular-area-aplicacao?chave=123&idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
+
 ```json
 {
-  "sucesso": {
-    "area": "200000",
-    "dataConsulta": "2016-05-14",
-    "mensagem": "Cálculo da área realizado com sucesso!"
-  }
+   "sucesso":{
+      "area":"31,25",
+      "dataConsulta":"2016-06-05",
+      "mensagem":"CÃ¡lculo da Ã¡rea realizado com sucesso!"
+   }
 }
 ```
