@@ -25,7 +25,6 @@ Envie um JSON no corpo da requisição, contendo:
 - `descEquipamentoAplicacao` (String) (__obrigatório__): Descrição do equipamento de aplicação.
 - `descRecomendacoes` (String): Descrição das recomendações de uso do prod.
 - `descModoAplicacao` (String) (__obrigatório__): Descrição do modo de aplicação do prod.
-- `unidadeDose` (String) (__obrigatório__): Unidade da dose.
 - `obs` (String): campo para observações.
 - `dataCadastro` (Date): data do cadastro.
 - `dataAtualizacao` (Date): data de atualização do cadastro.
