@@ -45,10 +45,9 @@ Content-Type: application/json
       "idProduto":1
    },
    "receita":{
-      "idReceita":4
+      "idReceita":23
    },
-   "idUnidadeAdquirir":1,
-   "dose":1,
+   "dose":1000,
    "nAplicacoes":1,
    "qtdeAdquirir":1,
    "volumeCalda":20,
@@ -56,7 +55,6 @@ Content-Type: application/json
    "descEquipamentoAplicacao":"Descrição do equipamento de aplicação",
    "descRecomendacoes":"Descrição das recomendações",
    "descModoAplicacao":"Descrição do modo de aplicação",
-   "unidadeDose":"Unidade da dose",
    "obs":"Obs teste",
    "dataCadastro":"2016-29-05",
    "dataAtualizacao":"2016-29-05"
