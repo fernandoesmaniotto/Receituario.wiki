@@ -12,6 +12,8 @@
  - Atualização de Agrônomo: [[Atualizar agrônomo]]
  - Consulta de Agrônomo: [[Consultar agrônomo]]
  - Cadastro de Produtor Rural: [[Inserir Produtor Rural]]
+ - Atualização de Produtor Rural: [[Atualizar Produtor Rural]]
+ - Consulta de Produtor Rural: [[Consulta de Produtor Rural]]
  - Abrir Receita: [[Inserir Receita]]
  - Inserir item na receita: [[Inserir Item Receita]]
  - Excluir Item da Receita: [[Excluir Item Receita]]
