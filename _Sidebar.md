@@ -9,6 +9,7 @@
  - Calcular área de aplicação: [[Calcular Área de Aplicação]] 
  - Receita emitida: [[Consulta Receita Emitida]]
  - Cadastro de Agrônomo: [[Inserir Agrônomo]]
+ - Atualização de Agrônomo: [[Atualizar agrônomo]]
  - Consulta de Agrônomo: [[Consultar agrônomo]]
  - Cadastro de Produtor Rural: [[Inserir Produtor Rural]]
  - Abrir Receita: [[Inserir Receita]]
