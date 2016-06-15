@@ -14,7 +14,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 - `idMunicipio` (Integer) (__obrigatório__): ID do município.
 - `idEstado` (Integer) (__obrigatório__): ID do estado.
-- `idEmpresaSistema` (Integer) (__obrigatório__): ID da empresa cadastrada.
+- `idEmpresaSistema` (Integer) (__obrigatório__): ID da empresa cadastrada (cadastrada por nós).
 - `nome` (String) (__obrigatório__): Nome do agrônomo.
 - `cpf` (String) (__obrigatório__): CPF do agrônomo.
 - `crea` (String) (__obrigatório__): Número do CREA do agrônomo.
