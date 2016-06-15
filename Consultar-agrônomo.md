@@ -12,13 +12,13 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 - `idAgronômo`: Nome do produto que deseja realizar a consulta.
 
 ### Retorno
-- `idAgronomo` (String) ID do agronômo
+- `idAgronomo` (String) ID do agrônomo
 - `nomeMunicipio` (String) Município
 - `nomeEstado` (String) Estado
-- `nome` (String) Nome do agronômo
-- `cpf` (String) CPF do agronômo
-- `crea` (String) CREA do agronômo
-- `profissao` (String) Profissão do agronônomo
+- `nome` (String) Nome do agrônomo
+- `cpf` (String) CPF do agrônomo
+- `crea` (String) CREA do agrônomo
+- `profissao` (String) Profissão do agrônomo
 - `cep` (String) CEP do endereço
 - `logradouro` (String) Endereço
 - `numero` (String) Número do endereço
