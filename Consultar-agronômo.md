@@ -1,0 +1,113 @@
+A consulta de produto oferece ao usuário 2 serviços para obter as informações, os quais são:
+
+### URLs
+
+- GET http://158.69.42.127/Integracao/receituario/api/v1/agromomo/consultar/todos?chave=123
+
+- GET http://158.69.42.127/Integracao/receituario/api/v1/agromomo/consultar/agronomo?chave=123&idAgronomo=1
+
+## Parâmetros
+
+- `chave`: A chave é fornecida pelos administradores da API do Receituário
+- `idAgronômo`: Nome do produto que deseja realizar a consulta.
+
+### Retorno
+- `idAgronomo` (String) ID do agronômo
+- `nomeMunicipio` (String) Município
+- `nomeEstado` (String) Estado
+- `nome` (String) Nome do agronômo
+- `cpf` (String) CPF do agronômo
+- `crea` (String) CREA do agronômo
+- `profissao` (String) Profissão do agronônomo
+- `cep` (String) CEP do endereço
+- `logradouro` (String) Endereço
+- `numero` (String) Número do endereço
+- `complemento` (String) Complemento do endereço
+- `nReceitasArt` (Integer) Número de receitas por art
+- `nReceitasMes` (Integer) Número de receita ao mês
+- `ultimaReceita` (Integer) Número da ultima receita
+- `ativo` (boolean) flag para registro ativo/inativo 
+- `buscaArt` (boolean) flag para busca por art
+- `artPrimaria` (Integer) Número da art primária
+- `artSecundaria` (Integer) Número da art secundária
+- `formatoReceita` (String) Formato da receita
+- `nCopias` (Integer) Número de cópias
+
+### Exemplos
+- GET http://158.69.42.127/Integracao/receituario/api/v1/produto/consultar/todos?chave=123
+```json
+[
+   {
+      "idAgronomo":2,
+      "nomeMunicipio":"Alta Floresta D\u0027Oeste",
+      "nomeEstado":"Acre",
+      "nome":"Teste",
+      "cpf":"402.230.547-98",
+      "crea":"292948349389",
+      "profissao":"Agronomo",
+      "cep":"82800-000",
+      "logradouro":"BR",
+      "numero":"2",
+      "complemento":"Casa",
+      "nReceitasArt":20,
+      "nReceitasMes":5,
+      "ultimaReceita":2,
+      "ativo":true,
+      "buscaArt":true,
+      "artPrimaria":"1",
+      "artSecundaria":"2",
+      "formatoReceita":1,
+      "nCopias":2
+   },
+   {
+      "idAgronomo":3,
+      "nomeMunicipio":"Mandirituba",
+      "nomeEstado":"Paraná",
+      "nome":"Fernando José",
+      "cpf":"000.000.000-00",
+      "crea":"111111111111",
+      "profissao":"Agronomo",
+      "cep":"00000-000",
+      "logradouro":"Br",
+      "numero":"12",
+      "complemento":"br",
+      "nReceitasArt":1,
+      "nReceitasMes":1,
+      "ultimaReceita":11,
+      "ativo":true,
+      "artPrimaria":"1",
+      "artSecundaria":"1"
+  }
+]
+```
+
+- GET http://158.69.42.127/Integracao/receituario/api/v1/produto/consultar/nome?chave=123&nomeProduto=Locker
+```json
+[
+   {
+      "idAgronomo":7,
+      "nomeMunicipio":"Alta Floresta D\u0027Oeste",
+      "nomeEstado":"Acre",
+      "nome":"AGRÔNOMO MARCOS TESTE",
+      "cpf":"0000000000",
+      "crea":"111.222/D",
+      "profissao":"ENGENHEIRO AGRÔNOMO",
+      "cep":"89218-570",
+      "logradouro":"RUA DAS PALMEIRAS",
+      "numero":"s/n",
+      "complemento":"SITIO",
+      "nReceitasArt":300,
+      "nReceitasMes":300,
+      "ultimaReceita":1,
+      "ativo":true,
+      "buscaArt":true,
+      "artPrimaria":"20161111",
+      "artSecundaria":"2017111",
+      "formatoReceita":1,
+      "nCopias":1,
+      "dataCadastro":"2016-05-30",
+      "dataAtualizacao":"2016-05-30"
+   }
+]
+```
+
