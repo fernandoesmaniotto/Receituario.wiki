@@ -11,17 +11,16 @@ A API do Receituário oferece um serviço para consultar a Receita pendente.
 
 ### Retorno
 
-- `idReceita` (Integer): ID da Receita.
-
-      - `idProdutorRural` (Integer): ID do Produtor Rural
-      - `nomeProdutorRural` (String): Nome do Produtor Rural
-      - `idAgronomo` (Integer): ID do agrônomo
-      - `nomeAgronomo` (String): Nome do agrônomo
-      - `latitude` (Decimal): Latitude
-      - `longitude` (Decimal): Longitude
-      - `dataEmissao` (Date): Data de emissão da Receita
-      - `tipoRegistro` (String): Tipo do registro
-      - `dataCadastro` (Date): Data do cadastro
+- `idReceita` (Integer): ID da Receita
+- `idProdutorRural` (Integer): ID do Produtor Rural
+- `nomeProdutorRural` (String): Nome do Produtor Rural
+- `idAgronomo` (Integer): ID do agrônomo
+- `nomeAgronomo` (String): Nome do agrônomo
+- `latitude` (Decimal): Latitude
+- `longitude` (Decimal): Longitude
+- `dataEmissao` (Date): Data de emissão da Receita
+- `tipoRegistro` (String): Tipo do registro
+- `dataCadastro` (Date): Data do cadastro
 
 ```json
 [
