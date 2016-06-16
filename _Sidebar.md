@@ -7,8 +7,7 @@
  - Alvo: [[Consulta de Alvo]]
  - Relação produto, cultura e alvo: [[Relação Produto, Cultura e Problema]]
  - Calcular área de aplicação: [[Calcular Área de Aplicação]] 
- - Receita emitida: [[Consulta Receita Emitida]]
- - Cadastro de Agrônomo: [[Inserir Agrônomo]]
+  - Cadastro de Agrônomo: [[Inserir Agrônomo]]
  - Atualização de Agrônomo: [[Atualizar agrônomo]]
  - Consulta de Agrônomo: [[Consultar agrônomo]]
  - Cadastro de Produtor Rural: [[Inserir Produtor Rural]]
@@ -19,4 +18,7 @@
  - Excluir Item da Receita: [[Excluir Item Receita]]
  - Emitir Receita: [[Emitir Receita]]
  - Excluir Receita: [[Excluir Receita]]
+ - Consultar Receita Emitida: [[Consulta Receita Emitida]]
+ - Consultar Receita Pendente: [[Consultar Receita Pendente]]
+ - Consultar Receita Todas as Receitas: [[Consultar todas as Receitas]]
  
