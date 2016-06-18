@@ -6,7 +6,7 @@ A API do Receituário Agronômico oferece um serviço para atualização do Prod
 
 ### URLs
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/produtor/atualizar
+- POST http://158.69.42.127/Integracao/receituario/api/v1/produtor/atualizar?chave=123
 
 ### Parâmetros
 
@@ -26,7 +26,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/produtor/atualizar
+- POST http://158.69.42.127/Integracao/receituario/api/v1/produtor/atualizar?chave=123
 
 Content-Type: application/json
 
