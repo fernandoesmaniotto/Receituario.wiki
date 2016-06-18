@@ -37,7 +37,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/agronomo/inserir
+- POST http://158.69.42.127/Integracao/receituario/api/v1/agronomo/inserir?chave=123
 
 Content-Type: application/json
 
