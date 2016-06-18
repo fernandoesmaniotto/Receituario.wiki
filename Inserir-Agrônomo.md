@@ -12,9 +12,7 @@ A API do Receituário Agronômico oferece um serviço para cadastro de agrônomo
 
 Envie um JSON no corpo da requisição, contendo:
 
-- `idMunicipio` (Integer) (__obrigatório__): ID do município.
-- `idEstado` (Integer) (__obrigatório__): ID do estado.
-- `idEmpresaSistema` (Integer) (__obrigatório__): ID da empresa cadastrada (cadastrada por nós).
+- `ibge` (Integer) (__obrigatório__): Código IBGE do município.
 - `nome` (String) (__obrigatório__): Nome do agrônomo.
 - `cpf` (String) (__obrigatório__): CPF do agrônomo.
 - `crea` (String) (__obrigatório__): Número do CREA do agrônomo.
@@ -46,14 +44,8 @@ Content-Type: application/json
 ```json
 {
    "municipio":{
-      "idMunicipio":1
-   },
-   "estado":{
-      "idEstado":1
-   },
-   "empresaSistema":{
-      "idEmpresaSistema":1
-   },
+      "ibge":1100023
+   },   
    "nome":"Fernando usuário teste",
    "cpf":"0000000000",
    "crea":"0000",
