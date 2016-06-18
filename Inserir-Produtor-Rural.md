@@ -12,8 +12,7 @@ A API do Receituário Agronômico oferece um serviço para cadastro de Produtor 
 
 Envie um JSON no corpo da requisição, contendo:
 
-- `idMunicipio` (Integer) (__obrigatório__): ID do município.
-- `idEstado` (Integer) (__obrigatório__): ID do estado.
+- `ibge` (Integer) (__obrigatório__): Código IBGE do município.
 - `nome` (String) (__obrigatório__): Nome do produtor rural.
 - `cpfCnpj` (String) (__obrigatório__): CPF ou CNPJ do produtor.
 - `telefone` (String) (__obrigatório__): Telefone do produtor rural.
@@ -32,10 +31,7 @@ Content-Type: application/json
 ```json
 {
    "municipio":{
-      "idMunicipio":1
-   },
-   "estado":{
-      "idEstado":1
+      "ibge":1100023
    },
    "nome":"Fernando teste produtor",
    "cpfCnpj":"000000",
