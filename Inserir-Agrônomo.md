@@ -28,8 +28,8 @@ Envie um JSON no corpo da requisição, contendo:
 - `buscaArt` (String): campo desabilitado
 - `artPrimaria` (String): Número de ART utilizada na emissão das Receitas Agro.
 - `artSecundaria` (String): Número de ART que substitui a primária após certo número de receitas emitidas.
-- `formatoReceita` (String): impressão da receita em formato PDF ou .txt.
-- `nCopias` (String): Quantidade de cópias da receita.
+- `formatoReceita` (Integer): impressão da receita em formato PDF ou .txt.
+- `nCopias` (Integer): Quantidade de cópias da receita.
 - `dataCadastro` (Date): Data do cadastro.
 - `dataAtualizacao` (Date): Data da última atualização.
 - `login` (String): Login para acesso.
