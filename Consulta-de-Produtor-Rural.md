@@ -9,7 +9,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ## Parâmetros
 
 - `chave`: A chave é fornecida pelos administradores da API do Receituário
-- `idAgronômo`: Nome do produto que deseja realizar a consulta.
+- `idProdutor`: ID do Produtor Rural.
 
 ### Retorno
 - `idProdutorRural` (Integer) ID do produtor rural
