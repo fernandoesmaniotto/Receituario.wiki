@@ -13,12 +13,12 @@ A API do Receituário Agronômico oferece um serviço para atualização do Prod
 Envie um JSON no corpo da requisição, contendo:
 
 - `idProdutorRural` (Integer) (__obrigatório__): ID do Produtor Rural
-- `ibge` (Integer) (__obrigatório__): Código IBGE do município.
-- `nome` (String) (__obrigatório__): Nome do produtor rural.
-- `cpfCnpj` (String) (__obrigatório__): CPF ou CNPJ do produtor.
-- `telefone` (String) (__obrigatório__): Telefone do produtor rural.
+- `ibge` (Integer): Código IBGE do município.
+- `nome` (String): Nome do produtor rural.
+- `cpfCnpj` (String): CPF ou CNPJ do produtor.
+- `telefone` (String): Telefone do produtor rural.
 - `endereco` (String): Endereço do produtor rural.
-- `localAplicacao` (String) (__obrigatório__): Local de aplicação do produto (Fazenda).
+- `localAplicacao` (String): Local de aplicação do produto (Fazenda).
 - `unidRecebimento` (String): Local para recebimento de embalagens de agrotóxicos.
 - `dataCadastro` (Date): Data de cadastro - padrão yyyy-MM-dd;
 - `dataAtualizacao` (Date): Data de atualização - padrão yyyy-MM-dd;
