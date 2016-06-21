@@ -14,7 +14,6 @@ Envie um JSON no corpo da requisição, contendo:
 
 - `idProdutorRural` (Integer) (__obrigatório__): ID do Produtor Rural
 - `ibge` (Integer) (__obrigatório__): Código IBGE do município.
-- `idEstado` (Integer) (__obrigatório__): ID do estado.
 - `nome` (String) (__obrigatório__): Nome do produtor rural.
 - `cpfCnpj` (String) (__obrigatório__): CPF ou CNPJ do produtor.
 - `telefone` (String) (__obrigatório__): Telefone do produtor rural.
