@@ -13,6 +13,7 @@ A API do Receituário Agronômico oferece um serviço para atualização de agr�
 Envie um JSON no corpo da requisição, contendo:
 
 - `idAgronomo` (Integer) (__obrigatório__): ID  do agrônomo.
+- `ibge` (Integer): Código do IBGE.
 - `nome` (String): Nome do agrônomo.
 - `cpf` (String): CPF do agrônomo.
 - `crea` (String): Número do CREA do agrônomo.
