@@ -2,11 +2,11 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/todos?chave=123
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/nome?chave=123&nomeCultura=Abacate
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/nome?chave=123&nomeCultura=Abacate
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/produto?chave=123&idProduto=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/produto?chave=123&idProduto=1
 
 ## Parâmetros
 
@@ -23,7 +23,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
 
 ### Exemplos
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/todos?chave=123
 ```json
 {
    "cultura":[
@@ -66,7 +66,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
    ]
 }
 ```
-- GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/nome?chave=123&nomeCultura=Abacate
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/nome?chave=123&nomeCultura=Abacate
 ```json
 {
    "cultura":[
@@ -79,7 +79,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
    ]
 }
 ```
-- GET http://158.69.42.127/Integracao/receituario/api/v1/cultura/consultar/produto?chave=123&idProduto=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/produto?chave=123&idProduto=1
 ```json
 {
    "cultura":[
