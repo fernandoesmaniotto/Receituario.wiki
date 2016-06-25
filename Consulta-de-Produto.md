@@ -2,9 +2,9 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/produto/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/todos?chave=123
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/produto/consultar/nome?chave=123&nomeProduto=Locker
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/nome?chave=123&nomeProduto=Locker
 
 ## Parâmetros
 
@@ -19,7 +19,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 - `ativo` (boolean) Se o produto esta ativo
 
 ### Exemplos
-- GET http://158.69.42.127/Integracao/receituario/api/v1/produto/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/todos?chave=123
 ```json
 {
    "produto":[
@@ -117,7 +117,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 }
 ```
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/produto/consultar/nome?chave=123&nomeProduto=Locker
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/nome?chave=123&nomeProduto=Locker
 ```json
 {
    "produto":[
