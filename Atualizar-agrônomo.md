@@ -6,7 +6,7 @@ A API do Receituário Agronômico oferece um serviço para atualização de agr�
 
 ### URLs
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/agronomo/atualizar?chave=123
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/atualizar?chave=123
 
 ### Parâmetros
 
@@ -38,7 +38,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/agronomo/atualizar?chave=123
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/atualizar?chave=123
 
 Content-Type: application/json
 
