@@ -2,9 +2,9 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/produtor/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/todos?chave=123
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/produtor/consultar/produtor?chave=123&idProdutor=5
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?chave=123&idProdutor=5
 
 ## Parâmetros
 
@@ -25,7 +25,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 - `dataAtualizacao` (Date) Data de atualização
 
 ### Exemplos
-- GET http://158.69.42.127/Integracao/receituario/api/v1/produtor/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/todos?chave=123
 ```json
 [
    {
@@ -232,7 +232,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ]
 ```
 
-- GET http://158.69.42.127/Integracao/receituario/api/v1/produtor/consultar/produtor?chave=123&idProdutor=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?chave=123&idProdutor=1
 ```json
 [
    {
