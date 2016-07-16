@@ -6,7 +6,7 @@ A API do Receituário Agronômico oferece um serviço para cadastrar a Receita A
 
 ### URLs
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/inserir?chave=123
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/inserir
 
 ### Parâmetros
 
@@ -21,7 +21,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/inserir?chave=123
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/inserir
 ```json
 {
    "produtorRural":{
