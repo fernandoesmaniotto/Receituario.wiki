@@ -2,13 +2,12 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/todos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/agronomo?chave=123&idAgronomo=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/agronomo?idAgronomo=1
 
 ## Parâmetros
 
-- `chave`: A chave é fornecida pelos administradores da API do Receituário
 - `idAgronômo`: Nome do produto que deseja realizar a consulta.
 
 ### Retorno
@@ -34,7 +33,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 - `nCopias` (Integer) Número de cópias
 
 ### Exemplos
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/todos
 ```json
 [
    {
@@ -81,7 +80,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ]
 ```
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/agronomo?chave=123&idAgronomo=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/agronomo?idAgronomo=1
 ```json
 [
    {
