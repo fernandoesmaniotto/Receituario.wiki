@@ -1,6 +1,7 @@
 - [[API Receituário]]
 - [[Como Funciona]]
 - [[Segurança]]
+- [[Dicas]]
 - [[Entidade API Receituário]]
  - Produto: [[Consulta de Produto]]
  - Cultura: [[Consulta de Cultura]]
