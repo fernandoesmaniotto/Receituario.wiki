@@ -2,11 +2,10 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/consultar/receita/emitida?chave=123&idReceita=4
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/consultar/receita/emitida?idReceita=4
 
 ## Parâmetros
 
-- `chave`: A chave é fornecida pelos administradores da API do Receituário
 - `idReceita`: ID da Receita que deseja consulta.
 
 ### Retorno
