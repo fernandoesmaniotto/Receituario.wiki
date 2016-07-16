@@ -6,7 +6,7 @@ A API do Receituário Agronômico oferece um serviço para cadastro de agrônomo
 
 ### URLs
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/inserir?chave=123
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/inserir
 
 ### Parâmetros
 
@@ -37,7 +37,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/inserir?chave=123
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/inserir
 
 Content-Type: application/json
 
