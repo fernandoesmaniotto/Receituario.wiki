@@ -2,11 +2,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/consultar/receitas?chave=123
-
-## Parâmetros
-
-- `chave`: A chave é fornecida pelos administradores da API do Receituário.
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/consultar/receitas
 
 ### Retorno
 
