@@ -2,15 +2,14 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/todos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/nome?chave=123&nomeCultura=Abacate
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/nome&nomeCultura=Abacate
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/produto?chave=123&idProduto=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/produto&idProduto=1
 
 ## Parâmetros
 
-- `chave`: A chave é fornecida pelos administradores da API do Receituário
 - `nomeCultura`: Valor passado para retornar dados de uma cultura
 - `idProduto`: Valor passado para retornar dados de um determinada cultura por produto
 
@@ -23,7 +22,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
 
 ### Exemplos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/todos
 ```json
 {
    "cultura":[
@@ -66,7 +65,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
    ]
 }
 ```
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/nome?chave=123&nomeCultura=Abacate
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/nome&nomeCultura=Abacate
 ```json
 {
    "cultura":[
@@ -79,7 +78,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
    ]
 }
 ```
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/produto?chave=123&idProduto=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/produto?idProduto=1
 ```json
 {
    "cultura":[
