@@ -2,15 +2,14 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/todos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/nome?chave=123&nomeAlvo=Acacia%20farnesiana
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/nome?nomeAlvo=Acacia%20farnesiana
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/cultura/produto?chave=123&idCultura=12&idProduto=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/cultura/produto?idCultura=12&idProduto=1
 
 ## Parâmetros
 
-- `chave`: A chave é fornecida pelos administradores da API do Receituário
 - `nomeAlvo`: Valor passado para retornar dados de um especifico alvo
 - `idCultura`: Valor passado para retornar dados de um determinado alvo por cultura
 - `idProduto`: Valor passado para retornar dados de um determinado alvo por produto
@@ -24,7 +23,7 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 
 ### Exemplos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/todos
 ```json
 {
    "alvo":[
@@ -62,7 +61,7 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 }
 ```
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/nome?chave=123&nomeAlvo=Acacia%20farnesiana
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/nome?nomeAlvo=Acacia%20farnesiana
 ```json
 {
    "alvo": [
@@ -75,7 +74,7 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
    ]
 }
 ```
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/cultura/produto?chave=123&idCultura=12&idProduto=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/cultura/produto?idCultura=12&idProduto=1
 ```json
 {
    "alvo":[
