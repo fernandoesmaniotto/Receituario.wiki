@@ -2,11 +2,10 @@ A API do Receituário Agronômico oferece uma forma para o usuário obter o calc
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/calcular-area-aplicacao?chave=123&idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/calcular-area-aplicacao?idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
 
 ## Parâmetros
 
-- `chave`: A chave é fornecida pelos administradores da API do Receituário
 - `idUnidadeDose`: ID da unidade da dose.
 - `qtdeAdquirir`: Quantidade a adquirir.
 - `nAplicacao`: Quantidade de aplicação.
@@ -20,7 +19,7 @@ A API do Receituário Agronômico oferece uma forma para o usuário obter o calc
 
 ## Exemplos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/calcular-area-aplicacao?chave=123&idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/calcular-area-aplicacao?idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
 
 ```json
 {
