@@ -2,13 +2,12 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/todos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?chave=123&idProdutor=5
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?idProdutor=5
 
 ## Parâmetros
 
-- `chave`: A chave é fornecida pelos administradores da API do Receituário
 - `idProdutor`: ID do Produtor Rural.
 
 ### Retorno
@@ -25,7 +24,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 - `dataAtualizacao` (Date) Data de atualização
 
 ### Exemplos
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/todos
 ```json
 [
    {
@@ -232,7 +231,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ]
 ```
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?chave=123&idProdutor=1
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?idProdutor=1
 ```json
 [
    {
