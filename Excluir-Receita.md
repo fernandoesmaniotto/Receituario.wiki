@@ -6,7 +6,7 @@ A API do Receituário oferece uma forma para excluir o cabeçalho da receita.
 
 ### URLs
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/excluir?chave=123
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/excluir
 
 ### Parâmetros
 
@@ -17,7 +17,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/excluir?chave=123
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/excluir
 
 Content-Type: application/json
 
