@@ -31,6 +31,7 @@ Envie um JSON no corpo da requisição, contendo:
 ### Exemplo
 
 - POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/inserir
+
 Content-Type: application/json
 
 ```json
