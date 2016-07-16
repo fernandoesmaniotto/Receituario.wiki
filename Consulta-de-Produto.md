@@ -2,13 +2,12 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/todos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/nome?chave=123&nomeProduto=Locker
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/nome?nomeProduto=Locker
 
 ## Parâmetros
 
-- `chave`: A chave é fornecida pelos administradores da API do Receituário
 - `nomeProduto`: Nome do produto que deseja realizar a consulta.
 
 ### Retorno
@@ -19,7 +18,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 - `ativo` (boolean) Se o produto esta ativo
 
 ### Exemplos
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/todos?chave=123
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/todos
 ```json
 {
    "produto":[
@@ -117,7 +116,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 }
 ```
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/nome?chave=123&nomeProduto=Locker
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produto/consultar/nome?nomeProduto=Locker
 ```json
 {
    "produto":[
