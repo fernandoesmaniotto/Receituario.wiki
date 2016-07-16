@@ -6,7 +6,7 @@ A API do Receituário Agronômico oferece um serviço para inserir item na Recei
 
 ### URLs
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/receita/inserir/item?chave=123
+- POST http://158.69.42.127/Integracao/receituario/api/v1/receita/inserir/item
 
 ### Parâmetros
 
