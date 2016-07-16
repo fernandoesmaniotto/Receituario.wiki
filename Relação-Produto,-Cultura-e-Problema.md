@@ -2,12 +2,11 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/carregar?chave=123&idProduto=1&idCultura=12&idAlvo=327&idProdutor=2
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/carregar?idProduto=1&idCultura=12&idAlvo=327&idProdutor=2
 
 
 ## Parâmetros
 
-- `chave`: A chave é fornecida pelos administradores da API do Receituário.
 - `idProduto`: ID do produto cadastrado na base do Receituário.
 - `idCultura`: ID da cultura cadastrado na base do Receituário.
 - `idAlvo`: ID do alvo cadastrado na base do Receituário.
@@ -50,7 +49,7 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
 
 ### Exemplos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/carregar?chave=123&idProduto=1&idCultura=12&idAlvo=327&idProdutor=2
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/carregar?idProduto=1&idCultura=12&idAlvo=327&idProdutor=2
 ```json
 [
    {
