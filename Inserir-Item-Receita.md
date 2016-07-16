@@ -6,7 +6,7 @@ A API do Receituário Agronômico oferece um serviço para inserir item na Recei
 
 ### URLs
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/receita/inserir/item
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/inserir/item
 
 ### Parâmetros
 
@@ -30,7 +30,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-- POST http://158.69.42.127/Integracao/receituario/api/v1/receita/inserir
+- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/inserir
 Content-Type: application/json
 
 ```json
