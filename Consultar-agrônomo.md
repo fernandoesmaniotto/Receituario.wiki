@@ -10,7 +10,8 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 ## Parâmetros
 
-- `idAgronômo`: Nome do produto que deseja realizar a consulta.
+- `idAgronômo`: ID do agrônomo.
+- `cpf`: CPF do agrônomo.
 
 ### Retorno
 - `idAgronomo` (String) ID do agrônomo
