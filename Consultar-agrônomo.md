@@ -6,6 +6,8 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 - GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/agronomo?idAgronomo=1
 
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/cpf?cpf=00000000000
+
 ## Parâmetros
 
 - `idAgronômo`: Nome do produto que deseja realizar a consulta.
@@ -81,6 +83,36 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ```
 
 - GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/agronomo?idAgronomo=1
+```json
+[
+   {
+      "idAgronomo":7,
+      "nomeMunicipio":"Alta Floresta D\u0027Oeste",
+      "nomeEstado":"Acre",
+      "nome":"AGRÔNOMO MARCOS TESTE",
+      "cpf":"0000000000",
+      "crea":"111.222/D",
+      "profissao":"ENGENHEIRO AGRÔNOMO",
+      "cep":"89218-570",
+      "logradouro":"RUA DAS PALMEIRAS",
+      "numero":"s/n",
+      "complemento":"SITIO",
+      "nReceitasArt":300,
+      "nReceitasMes":300,
+      "ultimaReceita":1,
+      "ativo":true,
+      "buscaArt":true,
+      "artPrimaria":"20161111",
+      "artSecundaria":"2017111",
+      "formatoReceita":1,
+      "nCopias":1,
+      "dataCadastro":"2016-05-30",
+      "dataAtualizacao":"2016-05-30"
+   }
+]
+```
+
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/cpf?cpf=00000000000
 ```json
 [
    {
