@@ -6,9 +6,12 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 - GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?idProdutor=5
 
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/cpf?cpf=00000000000
+
 ## Parâmetros
 
 - `idProdutor`: ID do Produtor Rural.
+- `cpf`: CPF/CNPJ do Produtor Rural.
 
 ### Retorno
 - `idProdutorRural` (Integer) ID do produtor rural
@@ -232,6 +235,25 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ```
 
 - GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?idProdutor=1
+```json
+[
+   {
+      "idProdutorRural":5,
+      "nomeMunicipio":"Alta Floresta D\u0027Oeste",
+      "nomeEstado":"Acre",
+      "nome":"produtor rural marcos freitas teste",
+      "cpfCnpj":"000000",
+      "telefone":"000000",
+      "endereco":"Rua teste",
+      "localAplicacao":"fazenda teste",
+      "unidRecebimento":"un",
+      "dataCadastro":"2016-05-09",
+      "dataAtualizacao":"2016-05-09"
+   }
+]
+```
+
+- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/cpf?cpf=00000000000
 ```json
 [
    {
