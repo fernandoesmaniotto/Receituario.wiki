@@ -38,7 +38,7 @@ Content-Type: application/json
    "telefone":"000000",
    "endereco":"Rua teste",
    "localAplicacao":"fazenda teste",
-   "unidRecebimento":"un",
+   "unidRecebimento":"Endereço para entrega das embalagens.",
    "dataCadastro":"2016-05-10",
    "dataAtualizacao":"2016-05-10"
 }
