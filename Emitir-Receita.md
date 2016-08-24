@@ -41,7 +41,7 @@ Content-Type: application/json
 - `endereco` (String) Endereço do produtor.
 - `telefone` (String) Telefone do produtor.
 - `nomeAgronomo` (String) Nome do agrônomo.
-- `ultimaReceita` (Integer) Número da última receita emitida.
+- `ultimaReceitaEmitida` (Integer) Número da última receita emitida.
 - `nReceita` (Integer) Número de receitas. 
 - `cpf` (String) CPF do agrônomo.
 - `profissao` (String) Profissão do agrônomo.
