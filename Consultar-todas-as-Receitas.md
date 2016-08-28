@@ -7,6 +7,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
 ### Retorno
 
 - `idReceita` (Integer): ID da Receita.
+- `numeroReceita` (Integer): Número da Receita emitida.
 - `idProdutorRural` (Integer): ID do Produtor Rural
 - `nomeProdutorRural` (String): Nome do Produtor Rural
 - `idAgronomo` (Integer): ID do agrônomo
@@ -21,6 +22,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
 [
   {
       "idReceita":17,
+      "numeroReceita": 501,
       "idProdutorRural":9,
       "nomeProdutorRural":"AGRICULTOR 4 TESTE",
       "idAgronomo":8,
@@ -31,6 +33,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":18,
+      "numeroReceita": 501,
       "idProdutorRural":9,
       "nomeProdutorRural":"AGRICULTOR 4 TESTE",
       "idAgronomo":8,
@@ -41,6 +44,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":19,
+      "numeroReceita": 501,
       "idProdutorRural":9,
       "nomeProdutorRural":"AGRICULTOR 4 TESTE",
       "idAgronomo":8,
@@ -52,6 +56,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":20,
+      "numeroReceita": 501,
       "idProdutorRural":9,
       "nomeProdutorRural":"AGRICULTOR 4 TESTE",
       "idAgronomo":8,
@@ -63,6 +68,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":21,
+      "numeroReceita": 501,
       "idProdutorRural":10,
       "nomeProdutorRural":"josé Teste agricultor",
       "idAgronomo":9,
@@ -74,6 +80,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":22,
+      "numeroReceita": 501,
       "idProdutorRural":10,
       "nomeProdutorRural":"josé Teste agricultor",
       "idAgronomo":9,
@@ -84,6 +91,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },  
    {
       "idReceita":27,
+      "numeroReceita": 501,
       "idProdutorRural":2,
       "nomeProdutorRural":"Fernando teste produtor",
       "idAgronomo":7,
@@ -94,6 +102,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":28,
+      "numeroReceita": 501,
       "idProdutorRural":10,
       "nomeProdutorRural":"josé Teste agricultor",
       "idAgronomo":9,
@@ -104,6 +113,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":29,
+      "numeroReceita": 501,
       "idProdutorRural":2,
       "nomeProdutorRural":"Fernando teste produtor",
       "idAgronomo":7,
@@ -114,6 +124,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":30,
+      "numeroReceita": 501,
       "idProdutorRural":2,
       "nomeProdutorRural":"Fernando teste produtor",
       "idAgronomo":7,
@@ -124,6 +135,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":31,
+      "numeroReceita": 501,
       "idProdutorRural":2,
       "nomeProdutorRural":"Fernando teste produtor",
       "idAgronomo":7,
@@ -134,6 +146,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":32,
+      "numeroReceita": 501,
       "idProdutorRural":2,
       "nomeProdutorRural":"Fernando teste produtor",
       "idAgronomo":7,
@@ -144,6 +157,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
    },
    {
       "idReceita":33,
+      "numeroReceita": 501,
       "idProdutorRural":2,
       "nomeProdutorRural":"Fernando teste produtor",
       "idAgronomo":7,
