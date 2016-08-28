@@ -87,7 +87,8 @@ Content-Type: application/json
 
 ```json
 {
-   "numeroReceita":4,
+   "idReceita":4,
+   "numeroReceita": 501,
    "dataEmissao":"2016-05-15",
    "nomeProdutor":"AGRICULTOR 4 TESTE",
    "cpfCnpjProdutor":"12344444444",
