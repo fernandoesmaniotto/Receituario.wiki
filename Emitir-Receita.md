@@ -29,7 +29,7 @@ Content-Type: application/json
 ```
 
 ### Retorno
-
+- `idReceita`: (Integer): ID da Receita.
 - `numeroReceita` (Integer): Número da Receita emitida.
 - `dataEmissao` (Date): Data de emissão da Receita.
 - `nomeProdutor` (String) Nome do produtor.
