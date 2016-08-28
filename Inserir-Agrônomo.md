@@ -21,12 +21,12 @@ Envie um JSON no corpo da requisição, contendo:
 - `logradouro` (String) : Descrição do endereço do agrônomo.
 - `numero` (String) : Número do endereço.
 - `complemento` (String): Complemento do endereço.
-- `nReceitasArt` (Integer): Quantidade de receitas por ART.
+- `nReceitasArt` (Integer) (__obrigatório__): Quantidade de receitas por ART.
 - `nReceitasMes` (Integer): Quantidade de receitas por mês.
 - `ultimaReceita` (Integer) (__obrigatório__): Valor sequencial da receita emitida.
 - `ativo` (boolean): Determina se o cadastro esta ativo ou não.
 - `buscaArt` (String): campo desabilitado
-- `artPrimaria` (String): Número de ART utilizada na emissão das Receitas Agro.
+- `artPrimaria` (String) (__obrigatório__): Número de ART utilizada na emissão das Receitas Agro.
 - `artSecundaria` (String): Número de ART que substitui a primária após certo número de receitas emitidas.
 - `formatoReceita` (Integer): impressão da receita em formato PDF ou .txt.
 - `nCopias` (Integer): Quantidade de cópias da receita.
