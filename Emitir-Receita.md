@@ -30,7 +30,7 @@ Content-Type: application/json
 
 ### Retorno
 
-- `idReceita` (Integer): ID da Receita.
+- `numeroReceita` (Integer): Número da Receita emitida.
 - `dataEmissao` (Date): Data de emissão da Receita.
 - `nomeProdutor` (String) Nome do produtor.
 - `cpfCnpjProdutor` (String) cpf/cnpj do produtor.
@@ -87,7 +87,7 @@ Content-Type: application/json
 
 ```json
 {
-   "idReceita":4,
+   "numeroReceita":4,
    "dataEmissao":"2016-05-15",
    "nomeProdutor":"AGRICULTOR 4 TESTE",
    "cpfCnpjProdutor":"12344444444",
