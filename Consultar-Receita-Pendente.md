@@ -27,6 +27,7 @@ A API do Receituário oferece um serviço para consultar a Receita pendente.
 [
    {
       "idReceita":4,
+      "numeroReceita": 501,
       "idProdutorRural":2,
       "nomeProdutorRural":"Fernando teste produtor",
       "idAgronomo":4,
