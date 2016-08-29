@@ -10,8 +10,7 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 
 ### Retorno
 
-- `idReceita` (Integer): ID da Receita.
-- `numeroReceita` (Integer): Número da Receita emitida.
+- `idReceita` (Integer): ID da Receita..
 - `dataEmissao` (Date): Data de emissão da Receita.
 - `nomeProdutor` (String) Nome do produtor.
 - `cpfCnpjProdutor` (String) cpf/cnpj do produtor.
@@ -22,7 +21,6 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 - `endereco` (String) Endereço do produtor.
 - `telefone` (String) Telefone do produtor.
 - `nomeAgronomo` (String) Nome do agrônomo.
-- `ultimaReceita` (Integer) Número da última receita emitida.
 - `nReceita` (Integer) Número de receitas. 
 - `cpf` (String) CPF do agrônomo.
 - `profissao` (String) Profissão do agrônomo.
@@ -71,8 +69,7 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 
 ```json
 {
-   "idReceita":4,
-   "numeroReceita":501,
+   "idReceita":4,   
    "dataEmissao":"2016-05-15",
    "nomeProdutor":"AGRICULTOR 4 TESTE",
    "cpfCnpjProdutor":"12344444444",
@@ -82,8 +79,7 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
    "unidRecebimento":"UNIDADE DE RECEBIMENTO QUATRO BARRAS",
    "endereco":"BR",
    "telefone":"444444555454",
-   "nomeAgronomo":"AGRONOMO MARCOS TESTE 4",
-   "ultimaReceitaEmitida":1,
+   "nomeAgronomo":"AGRONOMO MARCOS TESTE 4",   
    "cpf":"44444444444",
    "profissao":"ENGENHEIRO AGRÔNOMO 4",
    "crea":"444444/D",
