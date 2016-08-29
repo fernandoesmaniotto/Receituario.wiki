@@ -29,8 +29,8 @@ Content-Type: application/json
 ```
 
 ### Retorno
-- `idReceita`: (Integer): ID da Receita.
-- `numeroReceita` (Integer): Número da Receita emitida.
+
+- `idReceita` (Integer): ID da Receita..
 - `dataEmissao` (Date): Data de emissão da Receita.
 - `nomeProdutor` (String) Nome do produtor.
 - `cpfCnpjProdutor` (String) cpf/cnpj do produtor.
@@ -41,8 +41,6 @@ Content-Type: application/json
 - `endereco` (String) Endereço do produtor.
 - `telefone` (String) Telefone do produtor.
 - `nomeAgronomo` (String) Nome do agrônomo.
-- `ultimaReceitaEmitida` (Integer) Número da última receita emitida.
-- `nReceita` (Integer) Número de receitas. 
 - `cpf` (String) CPF do agrônomo.
 - `profissao` (String) Profissão do agrônomo.
 - `crea` (String) Número do crea do agrônomo.
@@ -51,6 +49,9 @@ Content-Type: application/json
 - `cepEmpresa` (String) CEP da empresa.
 - `estadoEmpresa` (String) Estado da empresa.
 - `municipioEmpresa` (String) Município da empresa.
+- `ultimaReceitaEmitida` (Integer) Número da última receita emitida.
+- `artVinculada` (String) Valor da ART vincula a receita emitida.
+- `receitaArtDisponivel` (Integer) Quantidade de receita disponível por ART.
 - `itens` (List) Lista dos itens da receita.
    - `idReceitaItem` (Integer) ID do item da receita.
    - `nomeProduto` (String) Nome do produto.
@@ -87,8 +88,7 @@ Content-Type: application/json
 
 ```json
 {
-   "idReceita":4,
-   "numeroReceita": 501,
+   "idReceita":4,   
    "dataEmissao":"2016-05-15",
    "nomeProdutor":"AGRICULTOR 4 TESTE",
    "cpfCnpjProdutor":"12344444444",
@@ -98,8 +98,7 @@ Content-Type: application/json
    "unidRecebimento":"UNIDADE DE RECEBIMENTO QUATRO BARRAS",
    "endereco":"BR",
    "telefone":"444444555454",
-   "nomeAgronomo":"AGRONOMO MARCOS TESTE 4",
-   "ultimaReceitaEmitida":1,
+   "nomeAgronomo":"AGRONOMO MARCOS TESTE 4",   
    "cpf":"44444444444",
    "profissao":"ENGENHEIRO AGRÔNOMO 4",
    "crea":"444444/D",
@@ -108,6 +107,9 @@ Content-Type: application/json
    "cepEmpresa":"83820-000",
    "estadoEmpresa":"Paraná-PR",
    "municipioEmpresa":"Mandirituba",
+   "ultimaReceitaEmitida": 501,
+   "artVinculada": "1",
+   "receitaArtDisponivel": 43,
    "itens":[
       {
          "idReceitaItem":5,
