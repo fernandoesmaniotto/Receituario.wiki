@@ -92,6 +92,9 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
    "cepEmpresa":"83820-000",
    "estadoEmpresa":"Paraná-PR",
    "municipioEmpresa":"Mandirituba",
+   "ultimaReceitaEmitida": 501,
+   "artVinculada": "1",
+   "receitaArtDisponivel": 43,
    "itens":[
       {
          "idReceitaItem":5,
