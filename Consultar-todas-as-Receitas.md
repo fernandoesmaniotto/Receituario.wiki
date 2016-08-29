@@ -7,7 +7,6 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
 ### Retorno
 
 - `idReceita` (Integer): ID da Receita.
-- `numeroReceita` (Integer): Número da Receita emitida.
 - `idProdutorRural` (Integer): ID do Produtor Rural
 - `nomeProdutorRural` (String): Nome do Produtor Rural
 - `idAgronomo` (Integer): ID do agrônomo
@@ -16,82 +15,28 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
 - `longitude` (Decimal): Longitude
 - `dataEmissao` (Date): Data de emissão da Receita
 - `tipoRegistro` (String): Tipo do registro
-- `dataCadastro` (Date): Data do cadastro     
+- `dataCadastro` (Date): Data do cadastro   
+- `ultimaReceita` (Integer): Número da ultima receita emitida.
+- `receitaArtDisponivel` (Integer): Quantidade de receita disponível por ART
+- `artVinculada` (Integer): ART vincula a receita
 
 ```json
 [
   {
-      "idReceita":17,
-      "numeroReceita": 501,
+      "idReceita":17,    
       "idProdutorRural":9,
       "nomeProdutorRural":"AGRICULTOR 4 TESTE",
       "idAgronomo":8,
       "nomeAgronomo":"AGRONOMO MARCOS TESTE 4",
       "latitude":444100,
       "longitude":444100,
-      "dataCadastro":"2016-05-13"
-   },
+      "dataCadastro":"2016-05-13",
+      "ultimaReceita": 501,
+      "receitaArtDisponivel": 43,
+      "artVinculada": "123"
+   },   
    {
-      "idReceita":18,
-      "numeroReceita": 502,
-      "idProdutorRural":9,
-      "nomeProdutorRural":"AGRICULTOR 4 TESTE",
-      "idAgronomo":8,
-      "nomeAgronomo":"AGRONOMO MARCOS TESTE 4",
-      "latitude":444100,
-      "longitude":444100,
-      "dataCadastro":"2016-06-01"
-   },
-   {
-      "idReceita":19,
-      "numeroReceita": 503,
-      "idProdutorRural":9,
-      "nomeProdutorRural":"AGRICULTOR 4 TESTE",
-      "idAgronomo":8,
-      "nomeAgronomo":"AGRONOMO MARCOS TESTE 4",
-      "latitude":444100,
-      "longitude":444100,
-      "dataCadastro":"2016-06-01",
-      "dataAtualizacao":"2016-06-01"
-   },
-   {
-      "idReceita":20,
-      "numeroReceita": 504,
-      "idProdutorRural":9,
-      "nomeProdutorRural":"AGRICULTOR 4 TESTE",
-      "idAgronomo":8,
-      "nomeAgronomo":"AGRONOMO MARCOS TESTE 4",
-      "latitude":444100,
-      "longitude":444100,
-      "dataCadastro":"2016-06-01",
-      "dataAtualizacao":"2016-06-06"
-   },
-   {
-      "idReceita":21,
-      "numeroReceita": 505,
-      "idProdutorRural":10,
-      "nomeProdutorRural":"josé Teste agricultor",
-      "idAgronomo":9,
-      "nomeAgronomo":"Agrônomo Marcos Teste",
-      "latitude":500,
-      "longitude":500,
-      "dataCadastro":"2016-06-04",
-      "dataAtualizacao":"2016-06-04"
-   },
-   {
-      "idReceita":22,
-      "numeroReceita": 506,
-      "idProdutorRural":10,
-      "nomeProdutorRural":"josé Teste agricultor",
-      "idAgronomo":9,
-      "nomeAgronomo":"Agrônomo Marcos Teste",
-      "latitude":111100,
-      "longitude":111100,
-      "dataCadastro":"2016-05-13"
-   },  
-   {
-      "idReceita":27,
-      "numeroReceita": 507,
+      "idReceita":33,     
       "idProdutorRural":2,
       "nomeProdutorRural":"Fernando teste produtor",
       "idAgronomo":7,
@@ -99,72 +44,9 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
       "latitude":100,
       "longitude":100,
       "dataCadastro":"2016-05-13"
-   },
-   {
-      "idReceita":28,
-      "numeroReceita": 508,
-      "idProdutorRural":10,
-      "nomeProdutorRural":"josé Teste agricultor",
-      "idAgronomo":9,
-      "nomeAgronomo":"Agrônomo Marcos Teste",
-      "latitude":100,
-      "longitude":100,
-      "dataCadastro":"2016-05-13"
-   },
-   {
-      "idReceita":29,
-      "numeroReceita": 509,
-      "idProdutorRural":2,
-      "nomeProdutorRural":"Fernando teste produtor",
-      "idAgronomo":7,
-      "nomeAgronomo":"AGRÔNOMO MARCOS TESTE",
-      "latitude":100,
-      "longitude":100,
-      "dataCadastro":"2016-05-13"
-   },
-   {
-      "idReceita":30,
-      "numeroReceita": 510,
-      "idProdutorRural":2,
-      "nomeProdutorRural":"Fernando teste produtor",
-      "idAgronomo":7,
-      "nomeAgronomo":"AGRÔNOMO MARCOS TESTE",
-      "latitude":100,
-      "longitude":100,
-      "dataCadastro":"2016-05-13"
-   },
-   {
-      "idReceita":31,
-      "numeroReceita": 511,
-      "idProdutorRural":2,
-      "nomeProdutorRural":"Fernando teste produtor",
-      "idAgronomo":7,
-      "nomeAgronomo":"AGRÔNOMO MARCOS TESTE",
-      "latitude":100,
-      "longitude":100,
-      "dataCadastro":"2016-05-13"
-   },
-   {
-      "idReceita":32,
-      "numeroReceita": 512,
-      "idProdutorRural":2,
-      "nomeProdutorRural":"Fernando teste produtor",
-      "idAgronomo":7,
-      "nomeAgronomo":"AGRÔNOMO MARCOS TESTE",
-      "latitude":100,
-      "longitude":100,
-      "dataCadastro":"2016-05-13"
-   },
-   {
-      "idReceita":33,
-      "numeroReceita": 513,
-      "idProdutorRural":2,
-      "nomeProdutorRural":"Fernando teste produtor",
-      "idAgronomo":7,
-      "nomeAgronomo":"AGRÔNOMO MARCOS TESTE",
-      "latitude":100,
-      "longitude":100,
-      "dataCadastro":"2016-05-13"
+      "ultimaReceita": 502,
+      "receitaArtDisponivel": 42,
+      "artVinculada": "123"
    }
 ]
 
