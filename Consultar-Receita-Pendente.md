@@ -22,6 +22,9 @@ A API do Receituário oferece um serviço para consultar a Receita pendente.
 - `dataEmissao` (Date): Data de emissão da Receita
 - `tipoRegistro` (String): Tipo do registro
 - `dataCadastro` (Date): Data do cadastro
+- `ultimaReceita` (Integer): Número da última Receita emitida
+- `receitaArtDisponivel` (Integer): Quantidade de Receita por ART disponível
+- `artVinculada` (String): ART vincula a emissão da Receita
 
 ```json
 [
@@ -37,6 +40,9 @@ A API do Receituário oferece um serviço para consultar a Receita pendente.
       "dataEmissao":"2016-05-15",
       "tipoRegistro":"S",
       "dataCadastro":"2016-05-09"
+      "ultimaReceita": 501,
+      "receitaArtDisponivel": 43,
+      "artVinculada": "123"
    }
 ]
 
