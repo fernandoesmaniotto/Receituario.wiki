@@ -34,7 +34,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 - `artSecundaria` (Integer) Número da art secundária
 - `formatoReceita` (String) Formato da receita
 - `nCopias` (Integer) Número de cópias
-
+- `receitaArtDisponivel` (Integer) Quantidade de receitas disponíveis por ART.
 ### Exemplos
 - GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/todos
 ```json
@@ -59,7 +59,8 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
       "artPrimaria":"1",
       "artSecundaria":"2",
       "formatoReceita":1,
-      "nCopias":2
+      "nCopias":2,
+      "receitaArtDisponivel": 43
    },
    {
       "idAgronomo":3,
@@ -78,7 +79,8 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
       "ultimaReceita":11,
       "ativo":true,
       "artPrimaria":"1",
-      "artSecundaria":"1"
+      "artSecundaria":"1",
+     "receitaArtDisponivel": 43
   }
 ]
 ```
@@ -108,7 +110,8 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
       "formatoReceita":1,
       "nCopias":1,
       "dataCadastro":"2016-05-30",
-      "dataAtualizacao":"2016-05-30"
+      "dataAtualizacao":"2016-05-30",
+      "receitaArtDisponivel": 43
    }
 ]
 ```
@@ -138,7 +141,8 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
       "formatoReceita":1,
       "nCopias":1,
       "dataCadastro":"2016-05-30",
-      "dataAtualizacao":"2016-05-30"
+      "dataAtualizacao":"2016-05-30",
+      "receitaArtDisponivel": 43
    }
 ]
 ```
