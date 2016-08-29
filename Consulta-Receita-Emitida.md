@@ -21,7 +21,6 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 - `endereco` (String) Endereço do produtor.
 - `telefone` (String) Telefone do produtor.
 - `nomeAgronomo` (String) Nome do agrônomo.
-- `nReceita` (Integer) Número de receitas. 
 - `cpf` (String) CPF do agrônomo.
 - `profissao` (String) Profissão do agrônomo.
 - `crea` (String) Número do crea do agrônomo.
