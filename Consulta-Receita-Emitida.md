@@ -32,6 +32,9 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 - `cepEmpresa` (String) CEP da empresa.
 - `estadoEmpresa` (String) Estado da empresa.
 - `municipioEmpresa` (String) Município da empresa.
+- `ultimaReceitaEmitida` (Integer) Número da última receita emitida.
+- `artVinculada` (String) Valor da ART vincula a receita emitida.
+- `receitaArtDisponivel` (Integer) Quantidade de receita disponível por ART.
 - `itens` (List) Lista dos itens da receita.
    - `idReceitaItem` (Integer) ID do item da receita.
    - `nomeProduto` (String) Nome do produto.
