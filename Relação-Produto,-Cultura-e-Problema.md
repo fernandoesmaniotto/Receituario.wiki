@@ -42,7 +42,8 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
 - `epocaPraga` (String) Época da praga.
 - `descModoAplicacao` (String) Descrição do modo de aplicação.
 - `tipoAplicacao` (String) Tipo de aplicação.
-- `localAplicacao` (String) Local de aplicação aplicação.
+- `idLocalAplicacao` (Integer) ID do Local de aplicação.
+- `localAplicacao` (String) Local de aplicação.
 - `idUnidadeDose` (Integer) ID da unidade da dose
 - `ambientes` (Array String) Lista de meio ambientes.
 - `ingredientes` (Array String) Lista de ingredientes ativos.
@@ -82,6 +83,7 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
       "epocaPraga":"Infecção",
       "descModoAplicacao":"Pulverizar no aparecimento dos primeiros sintomas da doença. Repetir a aplicação, se necessário, em intervalos de 10 a 15 dias. Usar óleo mineral na dose de 0,5 % v/v, até um máximo de 0,6 L/ha.",
       "tipoAplicacao":"Pulverização",
+      "idLocalAplicacao": 2,
       "localAplicacao":"Na cultura",
       "idUnidadeDose":19,
       "ambientes":[
