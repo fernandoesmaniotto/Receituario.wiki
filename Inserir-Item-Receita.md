@@ -16,6 +16,7 @@ Envie um JSON no corpo da requisição, contendo:
 - `idCultura` (Integer) (__obrigatório__): ID da cultura.
 - `idPragas` (Integer) (__obrigatório__): ID da praga.
 - `idReceita` (Integer) (__obrigatório__): ID da receita.
+- `idLocalAplicacao` (Integer) (__obrigatório__): ID do local de aplicação.
 - `dose` (Integer) (__obrigatório__): Dose do produto.
 - `nAplicacoes` (Integer) (__obrigatório__): número de aplicações do produto.
 - `qtdeAdquirir` (Integer) (__obrigatório__): quantidade a adquirir (essa informação já vem do Faturamento/venda do produto).
@@ -47,6 +48,9 @@ Content-Type: application/json
    },
    "receita":{
       "idReceita":23
+   },
+   "localAplicacao": {
+      "idLocalAplicacao": 3
    },
    "dose":1000,
    "nAplicacoes":1,
