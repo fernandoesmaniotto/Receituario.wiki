@@ -2,11 +2,11 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/todos
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produtor/consultar/todos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?idProdutor=5
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produtor/consultar/produtor?idProdutor=5
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/cpf?cpf=00000000000
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produtor/consultar/cpf?cpf=00000000000
 
 ## Parâmetros
 
@@ -27,7 +27,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 - `dataAtualizacao` (Date) Data de atualização
 
 ### Exemplos
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/todos
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produtor/consultar/todos
 ```json
 [
    {
@@ -234,7 +234,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ]
 ```
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/produtor?idProdutor=1
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produtor/consultar/produtor?idProdutor=1
 ```json
 [
    {
@@ -253,7 +253,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ]
 ```
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/consultar/cpf?cpf=00000000000
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produtor/consultar/cpf?cpf=00000000000
 ```json
 [
    {
