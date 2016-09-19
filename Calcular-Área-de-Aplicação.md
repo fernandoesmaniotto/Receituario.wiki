@@ -2,7 +2,7 @@ A API do Receituário Agronômico oferece uma forma para o usuário obter o calc
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/calcular-area-aplicacao?idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/receita/calcular-area-aplicacao?idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
 
 ## Parâmetros
 
@@ -19,7 +19,7 @@ A API do Receituário Agronômico oferece uma forma para o usuário obter o calc
 
 ## Exemplos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/calcular-area-aplicacao?idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/receita/calcular-area-aplicacao?idUnidadeDose=20&qtdeAdquirir=10&nAplicacao=1&dose=40&volumeCalda=800
 
 ```json
 {
