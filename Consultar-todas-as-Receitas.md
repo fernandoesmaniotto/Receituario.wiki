@@ -2,7 +2,7 @@ A API do Receituário oferece um serviço para consultar todas as Receitas.
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/consultar/receitas
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/receita/consultar/receitas
 
 ### Retorno
 
