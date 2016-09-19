@@ -6,7 +6,7 @@ A API do Receituário oferece uma forma para excluir itens adicionados na receit
 
 ### URLs
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/excluir/item
+- POST http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/receita/excluir/item
 
 ### Parâmetros
 
@@ -17,7 +17,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/excluir/item
+- POST http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/receita/excluir/item
 
 Content-Type: application/json
 
