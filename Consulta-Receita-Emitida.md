@@ -2,7 +2,7 @@ A API do Receituário oferece um serviço para consultar a Receita emitida.
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/consultar/receita/emitida?idReceita=4
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/receita/consultar/receita/emitida?idReceita=4
 
 ## Parâmetros
 
