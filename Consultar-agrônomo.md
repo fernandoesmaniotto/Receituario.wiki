@@ -2,11 +2,11 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/todos
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/agronomo/consultar/todos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/agronomo?idAgronomo=1
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/agronomo/consultar/agronomo?idAgronomo=1
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/cpf?cpf=00000000000
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/agronomo/consultar/cpf?cpf=00000000000
 
 ## Parâmetros
 
@@ -36,7 +36,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 - `nCopias` (Integer) Número de cópias
 - `receitaArtDisponivel` (Integer) Quantidade de receitas disponíveis por ART.
 ### Exemplos
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/todos
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/agronomo/consultar/todos
 ```json
 [
    {
@@ -85,7 +85,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ]
 ```
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/agronomo?idAgronomo=1
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/agronomo/consultar/agronomo?idAgronomo=1
 ```json
 [
    {
@@ -116,7 +116,7 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ]
 ```
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/agronomo/consultar/cpf?cpf=00000000000
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/agronomo/consultar/cpf?cpf=00000000000
 ```json
 [
    {
