@@ -6,7 +6,7 @@ A API do Receituário Agronômico oferece um serviço para atualização do Prod
 
 ### URLs
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/atualizar
+- POST http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produtor/atualizar
 
 ### Parâmetros
 
@@ -25,7 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-- POST http://api-receituario.jelasticlw.com.br/receituario/api/v1/produtor/atualizar
+- POST http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produtor/atualizar
 
 Content-Type: application/json
 
