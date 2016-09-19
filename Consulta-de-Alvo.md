@@ -2,11 +2,11 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/todos
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/alvo/consultar/todos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/nome?nomeAlvo=Acacia%20farnesiana
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/alvo/consultar/nome?nomeAlvo=Acacia%20farnesiana
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/cultura/produto?idCultura=12&idProduto=1
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/alvo/consultar/cultura/produto?idCultura=12&idProduto=1
 
 ## Parâmetros
 
@@ -23,7 +23,7 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 
 ### Exemplos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/todos
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/alvo/consultar/todos
 ```json
 {
    "alvo":[
@@ -61,7 +61,7 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 }
 ```
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/nome?nomeAlvo=Acacia%20farnesiana
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/alvo/consultar/nome?nomeAlvo=Acacia%20farnesiana
 ```json
 {
    "alvo": [
@@ -74,7 +74,7 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
    ]
 }
 ```
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/alvo/consultar/cultura/produto?idCultura=12&idProduto=1
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/alvo/consultar/cultura/produto?idCultura=12&idProduto=1
 ```json
 {
    "alvo":[
