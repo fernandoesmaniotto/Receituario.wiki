@@ -2,7 +2,7 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/carregar?idProduto=1&idCultura=12&idAlvo=327&idProdutor=2
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/receita/carregar?idProduto=1&idCultura=12&idAlvo=327&idProdutor=2
 
 
 ## Parâmetros
@@ -50,7 +50,7 @@ A APi do Receituário oferece uma forma para o usuário buscar informações par
 
 ### Exemplos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/receita/carregar?idProduto=1&idCultura=12&idAlvo=327&idProdutor=2
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/receita/carregar?idProduto=1&idCultura=12&idAlvo=327&idProdutor=2
 ```json
 [
    {
