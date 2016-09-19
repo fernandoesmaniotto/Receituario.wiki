@@ -2,11 +2,11 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
 
 ### URLs
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/todos
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/cultura/consultar/todos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/nome&nomeCultura=Abacate
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/cultura/consultar/nome&nomeCultura=Abacate
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/produto&idProduto=1
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/cultura/consultar/produto&idProduto=1
 
 ## Parâmetros
 
@@ -22,7 +22,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
 
 ### Exemplos
 
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/todos
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/cultura/consultar/todos
 ```json
 {
    "cultura":[
@@ -65,7 +65,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
    ]
 }
 ```
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/nome&nomeCultura=Abacate
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/cultura/consultar/nome&nomeCultura=Abacate
 ```json
 {
    "cultura":[
@@ -78,7 +78,7 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
    ]
 }
 ```
-- GET http://api-receituario.jelasticlw.com.br/receituario/api/v1/cultura/consultar/produto?idProduto=1
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/cultura/consultar/produto?idProduto=1
 ```json
 {
    "cultura":[
