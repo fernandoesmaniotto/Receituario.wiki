@@ -6,9 +6,13 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 - GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produto/consultar/nome?nomeProduto=Locker
 
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produto/consultar/mapa?codigo=14211
+
+
 ## Parâmetros
 
 - `nomeProduto`: Nome do produto que deseja realizar a consulta.
+- `codigo`: Código do mapa do produto que deseja realizar a consulta.
 
 ### Retorno
 
@@ -117,6 +121,21 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 ```
 
 - GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produto/consultar/nome?nomeProduto=Locker
+```json
+{
+   "produto":[
+      {
+         "idProduto":1,
+         "nomeProduto":"Locker",
+         "registroMapa":"14211",
+         "ativo":true
+      }
+   ]
+}
+```
+
+- GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produto/consultar/mapa?codigo=14211
+
 ```json
 {
    "produto":[
