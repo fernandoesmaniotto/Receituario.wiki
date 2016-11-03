@@ -1,4 +1,4 @@
-A consulta de cultura oferece ao usuário 3 serviços para obter as informações, os quais são:
+A consulta de cultura oferece ao usuário 3 serviços para obter as informações:
 
 ### URLs
 
@@ -10,15 +10,15 @@ A consulta de cultura oferece ao usuário 3 serviços para obter as informaçõe
 
 ## Parâmetros
 
-- `nomeCultura`: Valor passado para retornar dados de uma cultura
-- `idProduto`: Valor passado para retornar dados de um determinada cultura por produto
+- `nomeCultura`: Nome da cultura que se deseja realizar a pesquisa.
+- `idProduto`: Código do produto que se deseja realizar a pesquisa.
 
 ### Retorno
 
-- `idCultura` (Integer): Identificador único
-- `nomeComum` (String): Nome comum da cultura, ex: Abacate
-- `nomeCientifico` (String) Nome cientifico da cultura
-- `codSiagro` (Integer) Código do Siagro
+- `idCultura` (Integer): Identificador único da cultura.
+- `nomeComum` (String): Nome comum da cultura, ex: Abacate.
+- `nomeCientifico` (String) Nome científico da cultura.
+- `codSiagro` (Integer) Código do Siagro.
 
 ### Exemplos
 
