@@ -1,4 +1,4 @@
-A API do Receituário Agronômico oferece um serviço para inserir item na Receita Agronômica na base de dados do Receituário.
+A API do Receituário Agronômico oferece um serviço para inserir item na receita.
 
 <!--
 ## POST Inserir Item Receita
@@ -12,16 +12,16 @@ A API do Receituário Agronômico oferece um serviço para inserir item na Recei
 
 Envie um JSON no corpo da requisição, contendo:
 
-- `idProduto` (Integer) (__obrigatório__): ID do produto.
-- `idCultura` (Integer) (__obrigatório__): ID da cultura.
-- `idPragas` (Integer) (__obrigatório__): ID da praga.
-- `idReceita` (Integer) (__obrigatório__): ID da receita.
+- `idProduto` (Integer) (__obrigatório__): ID do produto, determinada qual é o produto que será feita a receita.
+- `idCultura` (Integer) (__obrigatório__): ID da cultura, determinada qual é a cultura que será feita a receita.
+- `idPragas` (Integer) (__obrigatório__): ID da praga, determinada qual é a praga que será feita a receita..
+- `idReceita` (Integer) (__obrigatório__): ID da receita, é o código da Receita gerada.
 - `idLocalAplicacao` (Integer) (__obrigatório__): ID do local de aplicação.
 - `dose` (Integer) (__obrigatório__): Dose do produto.
-- `nAplicacoes` (Integer) (__obrigatório__): número de aplicações do produto.
-- `qtdeAdquirir` (Integer) (__obrigatório__): quantidade a adquirir (essa informação já vem do Faturamento/venda do produto).
-- `volumeCalda` (Integer) (__obrigatório__): volume de calda em L/ha do produto.
-- `areaAplicacao` (Long) (__obrigatório__): área calculada em função da dose e nº aplic.
+- `nAplicacoes` (Integer) (__obrigatório__): Número de aplicações do produto.
+- `qtdeAdquirir` (Integer) (__obrigatório__): Quantidade a adquirir (essa informação já vem do Faturamento/venda do produto).
+- `volumeCalda` (Integer) (__obrigatório__): Volume de calda em L/ha do produto.
+- `areaAplicacao` (Long) (__obrigatório__): Área calculada em função da dose e nº aplic.
 - `descEquipamentoAplicacao` (String) (__obrigatório__): Descrição do equipamento de aplicação.
 - `descRecomendacoes` (String): Descrição das recomendações de uso do prod.
 - `descModoAplicacao` (String) (__obrigatório__): Descrição do modo de aplicação do prod.
