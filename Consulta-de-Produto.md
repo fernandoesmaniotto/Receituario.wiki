@@ -1,4 +1,4 @@
-A consulta de produto oferece ao usuário 2 serviços para obter as informações, os quais são:
+A consulta de produto oferece ao usuário 3 serviços para obter as informações:
 
 ### URLs
 
@@ -16,10 +16,10 @@ A consulta de produto oferece ao usuário 2 serviços para obter as informaçõe
 
 ### Retorno
 
-- `idProduto` (Integer): Identificador único
-- `nomeProduto` (String): Nome do produto
-- `registroMapa` (String) Registro do mapa
-- `ativo` (boolean) Se o produto esta ativo
+- `idProduto` (Integer): Identificador único.
+- `nomeProduto` (String): Nome do produto.
+- `registroMapa` (String) Registro do mapa é um código do produto único.
+- `ativo` (boolean) Se o produto esta ativo.
 
 ### Exemplos
 - GET http://api-receituario.cloudapp.net/Homologacao/receituario/api/v1/produto/consultar/todos
