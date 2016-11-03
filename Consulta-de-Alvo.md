@@ -1,4 +1,4 @@
-A consulta de alvo oferece ao usuário 3 serviços para obter as informações, os quais são:
+A consulta de alvo oferece ao usuário 3 serviços para obter as informações:
 
 ### URLs
 
@@ -10,16 +10,16 @@ A consulta de alvo oferece ao usuário 3 serviços para obter as informações, 
 
 ## Parâmetros
 
-- `nomeAlvo`: Valor passado para retornar dados de um especifico alvo
-- `idCultura`: Valor passado para retornar dados de um determinado alvo por cultura
-- `idProduto`: Valor passado para retornar dados de um determinado alvo por produto
+- `nomeAlvo`: Nome do alvo que se deseja realizar a pesquisa.
+- `idCultura`: ID da cultura que se deseja realizar a pesquisa.
+- `idProduto`: ID do produto que se deseja realizar a pesquisa.
 
 ### Retorno
 
-- `idAlvo` (Integer): Identificador único
-- `nomeComum` (String): Nome comum da praga, ex: Abacate
-- `nomeCientifico` (String) Nome cientifico da praga
-- `codSiagro` (Integer) Código do Siagro
+- `idAlvo` (Integer): ID do alvo.
+- `nomeComum` (String): Nome comum da praga, ex: Abacate.
+- `nomeCientifico` (String) Nome científico da praga.
+- `codSiagro` (Integer) Código do Siagro.
 
 ### Exemplos
 
