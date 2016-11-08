@@ -1,5 +1,3 @@
-Receituário Agronômico
-
 A integração com o Receituário Agronômico é feita através de uma API em protocolo HTTP (modelo REST), e os dados são comunicados em formato JSON. Apesar das siglas complicadas, o processo é muito simples. Seu software poderá se comunicar com nossos servidores através de requisições HTTP, de forma muito parecida com um navegador de internet.
 
 O protocolo HTTP é utilizado pelos navegadores para se comunicar com servidores web, através dos métodos GET e POST. Você irá utilizar estes mesmos métodos para fazer leitura, cadastro e atualização de registros em nossa API.
