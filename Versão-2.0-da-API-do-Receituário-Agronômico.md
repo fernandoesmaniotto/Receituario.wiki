@@ -1,0 +1,1 @@
+Através do endereço https://fernandoesmaniotto.gitbooks.io/api-receituario-v2-0/content/ é possível ter acesso ao manual de integração do Receituário Agronômico versão 2.0.
