@@ -1,1 +1,1 @@
-Welcome to the Receituario wiki!
+www.webreceita.agr.br
